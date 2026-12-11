@@ -28,6 +28,13 @@ engine = create_db_engine(get_settings().database_url)
 SessionLocal = create_session_factory(engine)
 
 
+def init_db(target_engine: Engine | None = None) -> None:
+    """Import ORM models and create database tables if they do not exist."""
+    import app.models  # noqa: F401
+
+    Base.metadata.create_all(bind=target_engine or engine)
+
+
 def get_db() -> Generator[Session, None, None]:
     """Yield a database session per request and ensure it closes afterward."""
     db = SessionLocal()

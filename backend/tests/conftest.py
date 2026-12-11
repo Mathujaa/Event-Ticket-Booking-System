@@ -6,6 +6,7 @@ from fastapi.testclient import TestClient
 from sqlalchemy import Engine
 from sqlalchemy.orm import Session, sessionmaker
 
+import app.models  # noqa: F401
 from app.database import Base, create_db_engine, create_session_factory, get_db
 from app.main import app
 
@@ -54,6 +55,7 @@ def db_session(
 
 @pytest.fixture()
 def client(
+    monkeypatch: pytest.MonkeyPatch,
     test_session_factory: sessionmaker[Session],
 ) -> Generator[TestClient, None, None]:
     """Provide a FastAPI TestClient using the isolated test database."""
@@ -65,6 +67,7 @@ def client(
         finally:
             db.close()
 
+    monkeypatch.setattr("app.main.init_db", lambda: None)
     app.dependency_overrides[get_db] = override_get_db
     try:
         with TestClient(app) as test_client:

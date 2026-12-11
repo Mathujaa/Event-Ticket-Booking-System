@@ -1,9 +1,20 @@
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+
 from fastapi import Depends, FastAPI
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.database import get_db
+from app.database import get_db, init_db
+from app.routers.auth import router as auth_router
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    """Initialize application database tables on server startup."""
+    init_db()
+    yield
 
 
 def create_app() -> FastAPI:
@@ -13,7 +24,10 @@ def create_app() -> FastAPI:
         title=settings.app_name,
         version=settings.app_version,
         debug=settings.debug,
+        lifespan=lifespan,
     )
+
+    application.include_router(auth_router)
 
     @application.get("/api/health", tags=["Health"])
     def health_check(db: Session = Depends(get_db)) -> dict[str, str]:

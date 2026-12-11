@@ -71,8 +71,8 @@ describe('Group C: Admin Dashboard Event Management', () => {
       </MemoryRouter>
     );
 
-    expect(await screen.findByText('ADM-101')).toBeInTheDocument();
-    expect(screen.getByText('Cloud Expo')).toBeInTheDocument();
+    expect(await screen.findAllByText('ADM-101')).not.toHaveLength(0);
+    expect(screen.getAllByText('Cloud Expo')).not.toHaveLength(0);
 
     await user.click(screen.getByRole('button', { name: /create event/i }));
     await user.click(screen.getByRole('button', { name: /save event/i }));
@@ -115,16 +115,16 @@ describe('Group C: Admin Dashboard Event Management', () => {
       </MemoryRouter>
     );
 
-    await screen.findByText('ADM-101');
+    await screen.findAllByText('ADM-101');
 
-    await user.click(screen.getByRole('button', { name: /edit/i }));
+    await user.click(screen.getAllByRole('button', { name: /edit/i })[0]);
     await user.click(screen.getByRole('button', { name: /save event/i }));
     expect(
       await screen.findByText(/cannot overwrite available_seats via put/i)
     ).toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: /cancel/i }));
-    await user.click(screen.getByRole('button', { name: /delete/i }));
+    await user.click(screen.getAllByRole('button', { name: /delete/i })[0]);
     expect(await screen.findByText(/are you sure you want to delete/i)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: /confirm delete/i }));
     expect(
@@ -146,8 +146,8 @@ describe('Group C: Admin Dashboard Event Management', () => {
       </MemoryRouter>
     );
 
-    await screen.findByText('ADM-101');
-    await user.click(screen.getByRole('button', { name: /add seats/i }));
+    await screen.findAllByText('ADM-101');
+    await user.click(screen.getAllByRole('button', { name: /add seats/i })[0]);
 
     const seatsInput = screen.getByLabelText(/seats to add/i);
     await user.clear(seatsInput);

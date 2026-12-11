@@ -6,6 +6,7 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.dependencies.auth import get_current_user, require_admin
 from app.models.user import User
+from app.schemas.booking import BookingCreateRequest, BookingResponse
 from app.schemas.event import (
     AddSeatsRequest,
     EventCreateRequest,
@@ -13,6 +14,7 @@ from app.schemas.event import (
     EventSearchFilters,
     EventUpdateRequest,
 )
+from app.services.booking_service import create_booking
 from app.services.event_service import (
     add_event_seats,
     create_event,
@@ -119,3 +121,25 @@ def add_seats_endpoint(
     """Atomically add seats to an existing event. Restricted to administrators."""
     event = add_event_seats(db=db, event_id=event_id, seats_to_add=payload.seats)
     return EventResponse.model_validate(event)
+
+
+@router.post(
+    "/{event_id}/book",
+    response_model=BookingResponse,
+    status_code=status.HTTP_201_CREATED,
+    summary="Book tickets for an upcoming event",
+)
+def book_event_endpoint(
+    event_id: int,
+    payload: BookingCreateRequest,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+) -> BookingResponse:
+    """Book one or more tickets for an upcoming event for the authenticated user."""
+    booking = create_booking(
+        db=db,
+        user=current_user,
+        event_id=event_id,
+        payload=payload,
+    )
+    return BookingResponse.model_validate(booking)

@@ -5,6 +5,8 @@ from sqlalchemy import Select, func, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from app.database import run_with_sqlite_retry
+from app.models.booking import Booking
 from app.models.event import Event
 from app.schemas.event import (
     EventCreateRequest,
@@ -44,7 +46,30 @@ def _ensure_unique_event_code(
         )
 
 
-def _commit_with_conflict_check(db: Session) -> None:
+def _event_has_bookings(db: Session, event_id: int) -> bool:
+    """Return True if at least one booking record references this event."""
+    existing_booking = db.execute(
+        select(Booking.id).where(Booking.event_id == event_id).limit(1)
+    ).scalar_one_or_none()
+    return existing_booking is not None
+
+
+def _acquire_event_write_lock_or_404(db: Session, event_id: int) -> None:
+    """Touch event row first to acquire SQLite write lock before reading state."""
+    result = db.execute(
+        update(Event)
+        .where(Event.id == event_id)
+        .values(updated_at=datetime.now(timezone.utc))
+    )
+    if result.rowcount == 0:
+        db.rollback()
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="Event not found.",
+        )
+
+
+def _commit_with_conflict_check(db: Session, detail: str = _DUPLICATE_EVENT_CODE_DETAIL) -> None:
     """Commit the current transaction and convert IntegrityError to HTTP 409."""
     try:
         db.commit()
@@ -52,7 +77,7 @@ def _commit_with_conflict_check(db: Session) -> None:
         db.rollback()
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
-            detail=_DUPLICATE_EVENT_CODE_DETAIL,
+            detail=detail,
         ) from exc
 
 
@@ -107,43 +132,90 @@ def update_event(
     event_id: int,
     payload: EventUpdateRequest,
 ) -> Event:
-    """Update an existing event while enforcing event_code uniqueness."""
-    event = _get_event_or_404(db, event_id)
-    _ensure_unique_event_code(db, payload.event_code, exclude_event_id=event_id)
+    """Update an existing event while protecting booked seat inventory and code uniqueness."""
 
-    for field_name, field_value in payload.model_dump().items():
-        setattr(event, field_name, field_value)
+    def _execute_update() -> Event:
+        _acquire_event_write_lock_or_404(db, event_id)
+        db.expire_all()
+        event = _get_event_or_404(db, event_id)
+        has_bookings = _event_has_bookings(db, event_id)
 
-    _commit_with_conflict_check(db)
-    db.refresh(event)
-    return event
+        if has_bookings and payload.available_seats != event.available_seats:
+            db.rollback()
+            raise HTTPException(
+                status_code=status.HTTP_409_CONFLICT,
+                detail=(
+                    "Cannot overwrite available_seats via PUT when booking records "
+                    "exist; use the add-seats endpoint instead."
+                ),
+            )
+
+        try:
+            _ensure_unique_event_code(
+                db, payload.event_code, exclude_event_id=event_id
+            )
+        except HTTPException:
+            db.rollback()
+            raise
+
+        update_fields = payload.model_dump()
+        if has_bookings:
+            update_fields.pop("available_seats", None)
+
+        for field_name, field_value in update_fields.items():
+            setattr(event, field_name, field_value)
+
+        _commit_with_conflict_check(db)
+        db.refresh(event)
+        return event
+
+    return run_with_sqlite_retry(db, _execute_update)
 
 
 def delete_event(db: Session, event_id: int) -> None:
-    """Delete an existing event by ID."""
-    event = _get_event_or_404(db, event_id)
-    db.delete(event)
-    db.commit()
+    """Delete an existing event if no booking records reference it."""
+
+    def _execute_delete() -> None:
+        _acquire_event_write_lock_or_404(db, event_id)
+        if _event_has_bookings(db, event_id):
+            db.rollback()
+            raise HTTPException(
+                status_code=status.HTTP_409_CONFLICT,
+                detail="Cannot delete an event with existing booking history.",
+            )
+
+        event = _get_event_or_404(db, event_id)
+        db.delete(event)
+        _commit_with_conflict_check(
+            db,
+            detail="Cannot delete an event with existing booking history.",
+        )
+
+    run_with_sqlite_retry(db, _execute_delete)
 
 
 def add_event_seats(db: Session, event_id: int, seats_to_add: int) -> Event:
     """Atomically increment an event's available_seats in the database."""
-    stmt = (
-        update(Event)
-        .where(Event.id == event_id)
-        .values(
-            available_seats=Event.available_seats + seats_to_add,
-            updated_at=datetime.now(timezone.utc),
-        )
-    )
-    result = db.execute(stmt)
-    if result.rowcount == 0:
-        db.rollback()
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND,
-            detail="Event not found.",
-        )
 
-    db.commit()
-    db.expire_all()
-    return _get_event_or_404(db, event_id)
+    def _execute_add_seats() -> Event:
+        stmt = (
+            update(Event)
+            .where(Event.id == event_id)
+            .values(
+                available_seats=Event.available_seats + seats_to_add,
+                updated_at=datetime.now(timezone.utc),
+            )
+        )
+        result = db.execute(stmt)
+        if result.rowcount == 0:
+            db.rollback()
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Event not found.",
+            )
+
+        db.commit()
+        db.expire_all()
+        return _get_event_or_404(db, event_id)
+
+    return run_with_sqlite_retry(db, _execute_add_seats)

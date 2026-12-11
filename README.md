@@ -63,3 +63,8 @@ You can also omit `--name` and `--email` to be prompted interactively. Duplicate
   - `start_date` and `end_date` accept either full ISO 8601 UTC timestamps (`2026-12-20T18:30:00Z`) or date-only strings (`2026-12-20`). Date-only `start_date` starts at `00:00:00Z`, and date-only `end_date` ends at `23:59:59.999999Z`.
   - Both date boundaries (`start_date <= date_time <= end_date`) and price boundaries (`min_price <= ticket_price <= max_price`) are inclusive, and past events (`date_time <= now`) are always excluded.
 - **Monetary Values:** `ticket_price` uses exact `Decimal` validation (up to 2 decimal places) and is stored in SQLite as integer minor units (cents/paise) to avoid floating-point rounding errors.
+
+## Event Integrity & Booking Policies
+
+- **Booking History Protection (`DELETE /api/events/{id}`):** SQLite enforces `PRAGMA foreign_keys=ON` and `ON DELETE RESTRICT` on `bookings.event_id`. Events referenced by existing bookings cannot be deleted (HTTP `409 Conflict`) so booking history is never orphaned; events without bookings can still be deleted.
+- **Seat Inventory Protection (`PUT /api/events/{id}`):** Once booking records exist for an event, `PUT` updates are blocked (HTTP `409 Conflict`) if they attempt to overwrite `available_seats`. Admins can still update ordinary event details (name, venue, category, date, price) by leaving `available_seats` unchanged, and can safely increment seats at any time via `POST /api/events/{id}/add-seats`.

@@ -1,6 +1,7 @@
 from datetime import datetime
+from typing import Annotated
 
-from pydantic import BaseModel, ConfigDict, EmailStr, field_validator
+from pydantic import BaseModel, BeforeValidator, ConfigDict, EmailStr, field_validator
 
 
 def normalize_email(email: str) -> str:
@@ -8,11 +9,21 @@ def normalize_email(email: str) -> str:
     return email.strip().lower()
 
 
+def _normalize_email_input(value: object) -> object:
+    """Normalize raw email input strings before Pydantic email validation."""
+    if isinstance(value, str):
+        return normalize_email(value)
+    return value
+
+
+NormalizedEmail = Annotated[EmailStr, BeforeValidator(_normalize_email_input)]
+
+
 class UserRegisterRequest(BaseModel):
     """Incoming request payload for public user registration."""
 
     name: str
-    email: EmailStr
+    email: NormalizedEmail
     password: str
 
     @field_validator("name")
@@ -25,14 +36,6 @@ class UserRegisterRequest(BaseModel):
         if len(cleaned) > 100:
             raise ValueError("Name must not exceed 100 characters.")
         return cleaned
-
-    @field_validator("email", mode="before")
-    @classmethod
-    def normalize_input_email(cls, value: object) -> object:
-        """Normalize email string before Pydantic email validation."""
-        if isinstance(value, str):
-            return normalize_email(value)
-        return value
 
     @field_validator("password")
     @classmethod
@@ -54,16 +57,8 @@ class UserRegisterRequest(BaseModel):
 class UserLoginRequest(BaseModel):
     """Incoming request payload for user login."""
 
-    email: EmailStr
+    email: NormalizedEmail
     password: str
-
-    @field_validator("email", mode="before")
-    @classmethod
-    def normalize_input_email(cls, value: object) -> object:
-        """Normalize email string before Pydantic email validation."""
-        if isinstance(value, str):
-            return normalize_email(value)
-        return value
 
     @field_validator("password")
     @classmethod

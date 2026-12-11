@@ -32,12 +32,11 @@ def get_current_user(
     try:
         payload = decode_access_token(credentials.credentials)
         subject = payload.get("sub")
-        user_id = int(subject) if subject is not None else None
+        if not isinstance(subject, str):
+            raise ValueError("Invalid token subject type.")
+        user_id = int(subject)
     except (jwt.InvalidTokenError, TypeError, ValueError) as exc:
         raise _unauthorized_exception("Invalid or expired authentication token.") from exc
-
-    if user_id is None:
-        raise _unauthorized_exception("Invalid authentication token payload.")
 
     user = db.get(User, user_id)
     if user is None:

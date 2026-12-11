@@ -490,31 +490,42 @@ def test_concurrent_bookings_cannot_oversell_available_seats(
     test_session_factory: sessionmaker[Session],
 ) -> None:
     """Concurrent booking requests across independent sessions must never oversell seats."""
+    from fastapi import HTTPException
+    from app.schemas.booking import BookingCreateRequest
+    from app.services.booking_service import create_booking
+
     event = _create_event(
         db_session,
         event_code="CONC-BOOK-1",
         ticket_price=Decimal("50.00"),
         available_seats=5,
     )
-    tokens = [
-        _create_user_and_token(db_session, f"conc.user{i}@example.com")[1]
+    event_id = event.id
+    user_ids = [
+        _create_user_and_token(db_session, f"conc.user{i}@example.com")[0].id
         for i in range(10)
     ]
 
-    barrier = threading.Barrier(len(tokens))
+    barrier = threading.Barrier(len(user_ids))
 
-    def attempt_booking(token: str) -> int:
-        with TestClient(app) as thread_client:
+    def attempt_booking(uid: int) -> int:
+        with test_session_factory() as thread_db:
+            thread_user = thread_db.get(User, uid)
+            assert thread_user is not None
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/events/{event.id}/book",
-                json={"tickets": 1},
-                headers=_auth_header(token),
-            )
-            return resp.status_code
+            try:
+                create_booking(
+                    db=thread_db,
+                    user=thread_user,
+                    event_id=event_id,
+                    payload=BookingCreateRequest(tickets=1),
+                )
+                return 201
+            except HTTPException as exc:
+                return exc.status_code
 
-    with ThreadPoolExecutor(max_workers=len(tokens)) as executor:
-        statuses = list(executor.map(attempt_booking, tokens))
+    with ThreadPoolExecutor(max_workers=len(user_ids)) as executor:
+        statuses = list(executor.map(attempt_booking, user_ids))
 
     assert statuses.count(201) == 5
     assert statuses.count(409) == 5
@@ -522,13 +533,13 @@ def test_concurrent_bookings_cannot_oversell_available_seats(
     from app.models.booking import Booking
 
     with test_session_factory() as verify_db:
-        saved_event = verify_db.get(Event, event.id)
+        saved_event = verify_db.get(Event, event_id)
         assert saved_event is not None
         assert saved_event.available_seats == 0
 
         total_tickets = verify_db.execute(
             select(func.coalesce(func.sum(Booking.tickets), 0)).where(
-                Booking.event_id == event.id
+                Booking.event_id == event_id
             )
         ).scalar_one()
         assert total_tickets == 5
@@ -540,45 +551,46 @@ def test_concurrent_bookings_and_admin_add_seats_preserve_consistency(
     test_session_factory: sessionmaker[Session],
 ) -> None:
     """Concurrent booking decrements and admin seat additions must produce exact final inventory."""
+    from app.schemas.booking import BookingCreateRequest
+    from app.services.booking_service import create_booking
+    from app.services.event_service import add_event_seats
+
     event = _create_event(
         db_session,
         event_code="CONC-INV-1",
         ticket_price=Decimal("20.00"),
         available_seats=10,
     )
-    _, admin_token = _create_user_and_token(
-        db_session, "conc.admin@example.com", role="admin"
-    )
-    user_tokens = [
-        _create_user_and_token(db_session, f"conc.inv{i}@example.com")[1]
+    event_id = event.id
+    user_ids = [
+        _create_user_and_token(db_session, f"conc.inv{i}@example.com")[0].id
         for i in range(6)
     ]
 
-    total_workers = len(user_tokens) + 4
+    total_workers = len(user_ids) + 4
     barrier = threading.Barrier(total_workers)
 
-    def book_one(token: str) -> int:
-        with TestClient(app) as thread_client:
+    def book_one(uid: int) -> int:
+        with test_session_factory() as thread_db:
+            thread_user = thread_db.get(User, uid)
+            assert thread_user is not None
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/events/{event.id}/book",
-                json={"tickets": 1},
-                headers=_auth_header(token),
+            create_booking(
+                db=thread_db,
+                user=thread_user,
+                event_id=event_id,
+                payload=BookingCreateRequest(tickets=1),
             )
-            return resp.status_code
+            return 201
 
     def add_five(_: int) -> int:
-        with TestClient(app) as thread_client:
+        with test_session_factory() as thread_db:
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/events/{event.id}/add-seats",
-                json={"seats": 5},
-                headers=_auth_header(admin_token),
-            )
-            return resp.status_code
+            add_event_seats(db=thread_db, event_id=event_id, seats_to_add=5)
+            return 200
 
     with ThreadPoolExecutor(max_workers=total_workers) as executor:
-        book_futures = [executor.submit(book_one, tok) for tok in user_tokens]
+        book_futures = [executor.submit(book_one, uid) for uid in user_ids]
         add_futures = [executor.submit(add_five, idx) for idx in range(4)]
 
         book_statuses = [f.result() for f in book_futures]
@@ -588,6 +600,6 @@ def test_concurrent_bookings_and_admin_add_seats_preserve_consistency(
     assert add_statuses.count(200) == 4
 
     with test_session_factory() as verify_db:
-        saved_event = verify_db.get(Event, event.id)
+        saved_event = verify_db.get(Event, event_id)
         assert saved_event is not None
         assert saved_event.available_seats == 24

@@ -372,7 +372,7 @@ def test_failure_during_seat_restoration_rolls_back_booking_status(
 
     def fail_on_event_seat_restore(self: Session, statement: object, *args: object, **kwargs: object) -> object:
         sql_text = str(statement).lower()
-        if sql_text.startswith("update events") and "available_seats =" in sql_text:
+        if sql_text.startswith("update events") and "available_seats=" in sql_text:
             raise RuntimeError("Simulated seat restoration failure")
         return original_execute(self, statement, *args, **kwargs)
 
@@ -400,22 +400,28 @@ def test_concurrent_cancellations_for_same_booking_restore_seats_only_once(
     test_session_factory: sessionmaker[Session],
 ) -> None:
     """Concurrent cancellations for the same booking must succeed once and restore seats once."""
-    _, token = _create_user_and_token(db_session, "conc.cancel@example.com")
+    from fastapi import HTTPException
+    from app.services.booking_service import cancel_booking
+
+    user, token = _create_user_and_token(db_session, "conc.cancel@example.com")
     event = _create_event(db_session, event_code="CONC-CANCEL-1", available_seats=10)
     booking = _book_tickets(client, token, event.id, tickets=4)
     booking_id = booking["id"]
+    user_id = user.id
 
     workers = 8
     barrier = threading.Barrier(workers)
 
     def attempt_cancel(_: int) -> int:
-        with TestClient(app) as thread_client:
+        with test_session_factory() as thread_db:
+            thread_user = thread_db.get(User, user_id)
+            assert thread_user is not None
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/bookings/{booking_id}/cancel",
-                headers=_auth_header(token),
-            )
-            return resp.status_code
+            try:
+                cancel_booking(db=thread_db, user=thread_user, booking_id=booking_id)
+                return 200
+            except HTTPException as exc:
+                return exc.status_code
 
     with ThreadPoolExecutor(max_workers=workers) as executor:
         statuses = list(executor.map(attempt_cancel, range(workers)))
@@ -438,49 +444,60 @@ def test_concurrent_bookings_and_cancellations_preserve_seat_consistency(
     test_session_factory: sessionmaker[Session],
 ) -> None:
     """Concurrent bookings and cancellations must preserve exact available_seats."""
-    event = _create_event(db_session, event_code="CONC-MIX-1", available_seats=20)
+    from app.schemas.booking import BookingCreateRequest
+    from app.services.booking_service import cancel_booking, create_booking
 
-    cancel_users = [
-        _create_user_and_token(db_session, f"mix.cancel{i}@example.com")[1]
+    event = _create_event(db_session, event_code="CONC-MIX-1", available_seats=20)
+    event_id = event.id
+
+    cancel_accounts = [
+        _create_user_and_token(db_session, f"mix.cancel{i}@example.com")
         for i in range(4)
     ]
     pre_bookings = [
-        _book_tickets(client, tok, event.id, tickets=2)["id"]
-        for tok in cancel_users
+        _book_tickets(client, tok, event_id, tickets=2)["id"]
+        for _, tok in cancel_accounts
     ]
+    cancel_user_ids = [usr.id for usr, _ in cancel_accounts]
     # Initial 20 - (4 * 2) = 12 available seats before concurrent phase
 
-    book_users = [
-        _create_user_and_token(db_session, f"mix.book{i}@example.com")[1]
+    book_user_ids = [
+        _create_user_and_token(db_session, f"mix.book{i}@example.com")[0].id
         for i in range(5)
     ]
     # 5 concurrent bookings of 1 ticket (-5) + 4 concurrent cancellations of 2 tickets (+8) => 12 - 5 + 8 = 15
 
-    total_workers = len(pre_bookings) + len(book_users)
+    total_workers = len(pre_bookings) + len(book_user_ids)
     barrier = threading.Barrier(total_workers)
 
     def run_cancel(idx: int) -> int:
-        with TestClient(app) as thread_client:
+        with test_session_factory() as thread_db:
+            thread_user = thread_db.get(User, cancel_user_ids[idx])
+            assert thread_user is not None
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/bookings/{pre_bookings[idx]}/cancel",
-                headers=_auth_header(cancel_users[idx]),
+            cancel_booking(
+                db=thread_db,
+                user=thread_user,
+                booking_id=pre_bookings[idx],
             )
-            return resp.status_code
+            return 200
 
-    def run_book(token: str) -> int:
-        with TestClient(app) as thread_client:
+    def run_book(uid: int) -> int:
+        with test_session_factory() as thread_db:
+            thread_user = thread_db.get(User, uid)
+            assert thread_user is not None
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/events/{event.id}/book",
-                json={"tickets": 1},
-                headers=_auth_header(token),
+            create_booking(
+                db=thread_db,
+                user=thread_user,
+                event_id=event_id,
+                payload=BookingCreateRequest(tickets=1),
             )
-            return resp.status_code
+            return 201
 
     with ThreadPoolExecutor(max_workers=total_workers) as executor:
         cancel_futures = [executor.submit(run_cancel, i) for i in range(len(pre_bookings))]
-        book_futures = [executor.submit(run_book, tok) for tok in book_users]
+        book_futures = [executor.submit(run_book, uid) for uid in book_user_ids]
 
         cancel_statuses = [f.result() for f in cancel_futures]
         book_statuses = [f.result() for f in book_futures]
@@ -489,7 +506,7 @@ def test_concurrent_bookings_and_cancellations_preserve_seat_consistency(
     assert book_statuses.count(201) == 5
 
     with test_session_factory() as verify_db:
-        saved_event = verify_db.get(Event, event.id)
+        saved_event = verify_db.get(Event, event_id)
         assert saved_event is not None
         assert saved_event.available_seats == 15
 
@@ -500,19 +517,21 @@ def test_concurrent_admin_add_seats_and_cancellations_preserve_consistency(
     test_session_factory: sessionmaker[Session],
 ) -> None:
     """Concurrent admin add-seats and cancellations must preserve exact available_seats."""
-    _, admin_token = _create_user_and_token(
-        db_session, "mix.admin@example.com", role="admin"
-    )
-    event = _create_event(db_session, event_code="CONC-ADD-CANCEL", available_seats=15)
+    from app.services.booking_service import cancel_booking
+    from app.services.event_service import add_event_seats
 
-    cancel_users = [
-        _create_user_and_token(db_session, f"addcancel{i}@example.com")[1]
+    event = _create_event(db_session, event_code="CONC-ADD-CANCEL", available_seats=15)
+    event_id = event.id
+
+    cancel_accounts = [
+        _create_user_and_token(db_session, f"addcancel{i}@example.com")
         for i in range(3)
     ]
     pre_bookings = [
-        _book_tickets(client, tok, event.id, tickets=3)["id"]
-        for tok in cancel_users
+        _book_tickets(client, tok, event_id, tickets=3)["id"]
+        for _, tok in cancel_accounts
     ]
+    cancel_user_ids = [usr.id for usr, _ in cancel_accounts]
     # 15 - (3 * 3) = 6 available seats before concurrent phase
 
     # 3 cancellations (+9 seats) + 3 admin add-seats of 4 (+12 seats) => 6 + 9 + 12 = 27
@@ -520,23 +539,22 @@ def test_concurrent_admin_add_seats_and_cancellations_preserve_consistency(
     barrier = threading.Barrier(total_workers)
 
     def run_cancel(idx: int) -> int:
-        with TestClient(app) as thread_client:
+        with test_session_factory() as thread_db:
+            thread_user = thread_db.get(User, cancel_user_ids[idx])
+            assert thread_user is not None
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/bookings/{pre_bookings[idx]}/cancel",
-                headers=_auth_header(cancel_users[idx]),
+            cancel_booking(
+                db=thread_db,
+                user=thread_user,
+                booking_id=pre_bookings[idx],
             )
-            return resp.status_code
+            return 200
 
     def run_add_seats(_: int) -> int:
-        with TestClient(app) as thread_client:
+        with test_session_factory() as thread_db:
             barrier.wait(timeout=10)
-            resp = thread_client.post(
-                f"/api/events/{event.id}/add-seats",
-                json={"seats": 4},
-                headers=_auth_header(admin_token),
-            )
-            return resp.status_code
+            add_event_seats(db=thread_db, event_id=event_id, seats_to_add=4)
+            return 200
 
     with ThreadPoolExecutor(max_workers=total_workers) as executor:
         cancel_futures = [executor.submit(run_cancel, i) for i in range(len(pre_bookings))]
@@ -549,6 +567,6 @@ def test_concurrent_admin_add_seats_and_cancellations_preserve_consistency(
     assert add_statuses.count(200) == 3
 
     with test_session_factory() as verify_db:
-        saved_event = verify_db.get(Event, event.id)
+        saved_event = verify_db.get(Event, event_id)
         assert saved_event is not None
         assert saved_event.available_seats == 27

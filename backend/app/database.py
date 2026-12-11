@@ -3,7 +3,7 @@ import random
 import time
 from typing import Any, TypeVar
 
-from sqlalchemy import Engine, create_engine, event
+from sqlalchemy import Engine, NullPool, create_engine, event
 from sqlalchemy.exc import OperationalError
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
@@ -20,11 +20,18 @@ def create_db_engine(database_url: str) -> Engine:
     """Create a SQLAlchemy engine configured with SQLite FK and concurrency pragmas."""
     is_sqlite = database_url.startswith("sqlite")
     connect_args: dict[str, object] = {}
+    engine_kwargs: dict[str, object] = {}
     if is_sqlite:
         connect_args["check_same_thread"] = False
         connect_args["timeout"] = 30.0
+        if ":memory:" not in database_url:
+            engine_kwargs["poolclass"] = NullPool
 
-    db_engine = create_engine(database_url, connect_args=connect_args)
+    db_engine = create_engine(
+        database_url,
+        connect_args=connect_args,
+        **engine_kwargs,
+    )
 
     if is_sqlite:
 

@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 from app.config import get_settings
 from app.database import get_db, init_db
 from app.routers.auth import router as auth_router
+from app.routers.events import router as events_router
 
 
 @asynccontextmanager
@@ -28,6 +29,7 @@ def create_app() -> FastAPI:
     )
 
     application.include_router(auth_router)
+    application.include_router(events_router)
 
     @application.get("/api/health", tags=["Health"])
     def health_check(db: Session = Depends(get_db)) -> dict[str, str]:

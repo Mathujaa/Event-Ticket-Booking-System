@@ -55,3 +55,8 @@ cd backend
 ```
 
 You can also omit `--name` and `--email` to be prompted interactively. Duplicate emails and existing normal user accounts are rejected safely without automatic role promotion.
+
+## API Date-Time & Monetary Conventions
+
+- **Date-Time Format:** All event timestamps (`date_time`, `created_at`, `updated_at`) use UTC ISO 8601 format (for example, `2026-12-25T18:30:00Z`). Offsets supplied by clients are normalized to UTC on storage and response.
+- **Monetary Values:** `ticket_price` uses exact `Decimal` validation (up to 2 decimal places) and is stored in SQLite as integer minor units (cents/paise) to avoid floating-point rounding errors.

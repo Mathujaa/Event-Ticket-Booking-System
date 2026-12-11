@@ -39,6 +39,19 @@ def _resolve_secret_key(environment: str) -> str:
     return configured
 
 
+def _parse_cors_origins(value: str | None, environment: str) -> tuple[str, ...]:
+    """Parse comma-separated CORS origins and forbid wildcard '*' in production."""
+    raw = (
+        value
+        if value is not None
+        else "http://localhost:5173,http://127.0.0.1:5173"
+    )
+    origins = tuple(item.strip() for item in raw.split(",") if item.strip())
+    if environment.lower() == "production" and "*" in origins:
+        raise ValueError("Wildcard '*' CORS origin is not allowed in production.")
+    return origins
+
+
 @dataclass(frozen=True)
 class Settings:
     """Application settings loaded from environment variables."""
@@ -51,6 +64,7 @@ class Settings:
     secret_key: str
     jwt_algorithm: str
     access_token_expire_minutes: int
+    cors_allowed_origins: tuple[str, ...]
 
 
 @lru_cache
@@ -67,5 +81,9 @@ def get_settings() -> Settings:
         jwt_algorithm=os.getenv("JWT_ALGORITHM", "HS256"),
         access_token_expire_minutes=int(
             os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "30")
+        ),
+        cors_allowed_origins=_parse_cors_origins(
+            os.getenv("CORS_ALLOWED_ORIGINS"),
+            environment,
         ),
     )

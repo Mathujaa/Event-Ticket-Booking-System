@@ -81,7 +81,7 @@ describe('Group A: Money utils, Auth Pages, and Route Protection', () => {
         password: 'StrongPass123',
       });
     });
-    expect(await screen.findByText(/upcoming events/i)).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: /upcoming events/i })).toBeInTheDocument();
   });
 
   it('redirects admin users to /admin after login and blocks normal users from /admin', async () => {

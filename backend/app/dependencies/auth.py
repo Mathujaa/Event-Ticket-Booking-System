@@ -57,3 +57,6 @@ def require_role(required_role: str) -> Callable[[User], User]:
         return current_user
 
     return role_checker
+
+
+require_admin = require_role("admin")

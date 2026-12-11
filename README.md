@@ -40,4 +40,18 @@ cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+Copy-Item .env.example .env
 ```
+
+Set a strong random `SECRET_KEY` (at least 32 characters) in `backend/.env` before starting the server. Never commit `.env` files or secrets.
+
+## Creating an Admin Account
+
+Public registration (`POST /api/auth/register`) always assigns the `user` role. To create an administrator account securely from the command line (using interactive `getpass` password prompts so passwords are never exposed in shell history):
+
+```powershell
+cd backend
+.\.venv\Scripts\python.exe -m app.scripts.create_admin --name "Admin Name" --email "admin@example.com"
+```
+
+You can also omit `--name` and `--email` to be prompted interactively. Duplicate emails and existing normal user accounts are rejected safely without automatic role promotion.

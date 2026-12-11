@@ -20,8 +20,12 @@ def _get_user_by_email(db: Session, email: str) -> User | None:
     ).scalar_one_or_none()
 
 
-def register_user(db: Session, payload: UserRegisterRequest) -> User:
-    """Register a new public user account with the default 'user' role."""
+def _create_user_with_role(
+    db: Session,
+    payload: UserRegisterRequest,
+    role: str,
+) -> User:
+    """Create a user with the specified role while enforcing unique emails."""
     normalized_email = normalize_email(str(payload.email))
     if _get_user_by_email(db, normalized_email) is not None:
         raise HTTPException(
@@ -33,7 +37,7 @@ def register_user(db: Session, payload: UserRegisterRequest) -> User:
         name=payload.name,
         email=normalized_email,
         password_hash=hash_password(payload.password),
-        role="user",
+        role=role,
     )
     db.add(user)
     try:
@@ -47,6 +51,22 @@ def register_user(db: Session, payload: UserRegisterRequest) -> User:
 
     db.refresh(user)
     return user
+
+
+def register_user(db: Session, payload: UserRegisterRequest) -> User:
+    """Register a new public user account with the default 'user' role."""
+    return _create_user_with_role(db=db, payload=payload, role="user")
+
+
+def create_admin_user(
+    db: Session,
+    name: str,
+    email: str,
+    password: str,
+) -> User:
+    """Validate and create a new admin account without promoting existing users."""
+    payload = UserRegisterRequest(name=name, email=email, password=password)
+    return _create_user_with_role(db=db, payload=payload, role="admin")
 
 
 def authenticate_user(db: Session, payload: UserLoginRequest) -> tuple[User, str]:

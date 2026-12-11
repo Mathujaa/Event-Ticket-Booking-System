@@ -120,4 +120,23 @@ describe('Group A: Money utils, Auth Pages, and Route Protection', () => {
     );
     expect(screen.getByText(/page not found/i)).toBeInTheDocument();
   });
+
+  it('logs out user and clears stored session', async () => {
+    const user = userEvent.setup();
+    localStorage.setItem('eventhub_token', 'jwt-user');
+    localStorage.setItem(
+      'eventhub_user',
+      JSON.stringify({ id: 1, name: 'Alice', email: 'alice@example.com', role: 'user' })
+    );
+
+    render(
+      <MemoryRouter initialEntries={['/events']}>
+        <App />
+      </MemoryRouter>
+    );
+
+    await user.click(screen.getByRole('button', { name: /sign out/i }));
+    expect(localStorage.getItem('eventhub_token')).toBeNull();
+    expect(screen.getByRole('heading', { name: /sign in to eventhub/i })).toBeInTheDocument();
+  });
 });

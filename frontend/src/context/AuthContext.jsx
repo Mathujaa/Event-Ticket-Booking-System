@@ -1,7 +1,6 @@
-import { createContext, useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { setUnauthorizedHandler } from '../services/api.js';
-
-export const AuthContext = createContext(null);
+import { AuthContext } from './authContextObject.js';
 
 const TOKEN_KEY = 'eventhub_token';
 const USER_KEY = 'eventhub_user';

@@ -45,7 +45,7 @@ describe('Group A: Money utils, Auth Pages, and Route Protection', () => {
     await user.type(screen.getByLabelText(/full name/i), 'Alice');
     await user.type(screen.getByLabelText(/email/i), 'alice@example.com');
     await user.type(screen.getByLabelText(/^password$/i), 'short');
-    await user.type(screen.getByLabelText(/confirm password/i), 'mismatch');
+    await user.type(screen.getByLabelText(/^confirm password$/i), 'mismatch');
     await user.click(screen.getByRole('button', { name: /create account/i }));
 
     expect(await screen.findByText(/at least 8 characters/i)).toBeInTheDocument();

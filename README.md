@@ -59,4 +59,7 @@ You can also omit `--name` and `--email` to be prompted interactively. Duplicate
 ## API Date-Time & Monetary Conventions
 
 - **Date-Time Format:** All event timestamps (`date_time`, `created_at`, `updated_at`) use UTC ISO 8601 format (for example, `2026-12-25T18:30:00Z`). Offsets supplied by clients are normalized to UTC on storage and response.
+- **Event Search Date & Price Boundaries (`GET /api/events/search`):**
+  - `start_date` and `end_date` accept either full ISO 8601 UTC timestamps (`2026-12-20T18:30:00Z`) or date-only strings (`2026-12-20`). Date-only `start_date` starts at `00:00:00Z`, and date-only `end_date` ends at `23:59:59.999999Z`.
+  - Both date boundaries (`start_date <= date_time <= end_date`) and price boundaries (`min_price <= ticket_price <= max_price`) are inclusive, and past events (`date_time <= now`) are always excluded.
 - **Monetary Values:** `ticket_price` uses exact `Decimal` validation (up to 2 decimal places) and is stored in SQLite as integer minor units (cents/paise) to avoid floating-point rounding errors.

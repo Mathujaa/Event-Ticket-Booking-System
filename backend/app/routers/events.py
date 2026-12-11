@@ -1,4 +1,6 @@
-from fastapi import APIRouter, Depends, Response, status
+from typing import Annotated
+
+from fastapi import APIRouter, Depends, Query, Response, status
 from sqlalchemy.orm import Session
 
 from app.database import get_db
@@ -8,6 +10,7 @@ from app.schemas.event import (
     AddSeatsRequest,
     EventCreateRequest,
     EventResponse,
+    EventSearchFilters,
     EventUpdateRequest,
 )
 from app.services.event_service import (
@@ -15,6 +18,7 @@ from app.services.event_service import (
     create_event,
     delete_event,
     list_upcoming_events,
+    search_events,
     update_event,
 )
 
@@ -49,6 +53,22 @@ def list_events_endpoint(
 ) -> list[EventResponse]:
     """Return upcoming events for authenticated users."""
     events = list_upcoming_events(db=db)
+    return [EventResponse.model_validate(event) for event in events]
+
+
+@router.get(
+    "/search",
+    response_model=list[EventResponse],
+    status_code=status.HTTP_200_OK,
+    summary="Search and filter upcoming events",
+)
+def search_events_endpoint(
+    filters: Annotated[EventSearchFilters, Query()],
+    db: Session = Depends(get_db),
+    _: User = Depends(get_current_user),
+) -> list[EventResponse]:
+    """Search upcoming events using optional name, venue, category, date, and price filters."""
+    events = search_events(db=db, filters=filters)
     return [EventResponse.model_validate(event) for event in events]
 
 

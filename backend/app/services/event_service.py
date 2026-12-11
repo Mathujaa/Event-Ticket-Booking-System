@@ -1,12 +1,16 @@
 from datetime import datetime, timezone
 
 from fastapi import HTTPException, status
-from sqlalchemy import select, update
+from sqlalchemy import Select, func, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.models.event import Event
-from app.schemas.event import EventCreateRequest, EventUpdateRequest
+from app.schemas.event import (
+    EventCreateRequest,
+    EventSearchFilters,
+    EventUpdateRequest,
+)
 
 _DUPLICATE_EVENT_CODE_DETAIL = "An event with this event_code already exists."
 
@@ -63,14 +67,38 @@ def create_event(db: Session, payload: EventCreateRequest) -> Event:
     return event
 
 
+def _upcoming_events_query() -> Select[tuple[Event]]:
+    """Build base query selecting only events that have not started yet."""
+    now_utc = datetime.now(timezone.utc)
+    return select(Event).where(Event.date_time > now_utc)
+
+
 def list_upcoming_events(db: Session) -> list[Event]:
     """Return all upcoming events ordered chronologically."""
-    now_utc = datetime.now(timezone.utc)
-    stmt = (
-        select(Event)
-        .where(Event.date_time > now_utc)
-        .order_by(Event.date_time.asc(), Event.id.asc())
-    )
+    stmt = _upcoming_events_query().order_by(Event.date_time.asc(), Event.id.asc())
+    return list(db.execute(stmt).scalars().all())
+
+
+def search_events(db: Session, filters: EventSearchFilters) -> list[Event]:
+    """Search upcoming events in SQLite using parameterized database-level filters."""
+    stmt = _upcoming_events_query()
+
+    if filters.name is not None:
+        stmt = stmt.where(Event.name.icontains(filters.name, autoescape=True))
+    if filters.venue is not None:
+        stmt = stmt.where(Event.venue.icontains(filters.venue, autoescape=True))
+    if filters.category is not None:
+        stmt = stmt.where(func.lower(Event.category) == filters.category.lower())
+    if filters.start_date is not None:
+        stmt = stmt.where(Event.date_time >= filters.start_date)
+    if filters.end_date is not None:
+        stmt = stmt.where(Event.date_time <= filters.end_date)
+    if filters.min_price is not None:
+        stmt = stmt.where(Event.ticket_price >= filters.min_price)
+    if filters.max_price is not None:
+        stmt = stmt.where(Event.ticket_price <= filters.max_price)
+
+    stmt = stmt.order_by(Event.date_time.asc(), Event.id.asc())
     return list(db.execute(stmt).scalars().all())
 
 

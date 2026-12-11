@@ -19,7 +19,8 @@ class ExactMoney(TypeDecorator[Decimal]):
         """Convert Decimal currency into exact integer minor units before DB write."""
         if value is None:
             return None
-        quantized = Decimal(value).quantize(Decimal("0.01"))
+        dec = value if isinstance(value, Decimal) else Decimal(str(value))
+        quantized = dec.quantize(Decimal("0.01"))
         return int((quantized * Decimal("100")).to_integral_exact())
 
     def process_result_value(

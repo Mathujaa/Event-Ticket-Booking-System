@@ -8,6 +8,8 @@ from sqlalchemy.orm import Session
 from app.models.event import Event
 from app.schemas.event import EventCreateRequest, EventUpdateRequest
 
+_DUPLICATE_EVENT_CODE_DETAIL = "An event with this event_code already exists."
+
 
 def _get_event_or_404(db: Session, event_id: int) -> Event:
     """Fetch an event by ID or raise HTTP 404 if it does not exist."""
@@ -34,8 +36,20 @@ def _ensure_unique_event_code(
     if existing is not None:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
-            detail="An event with this event_code already exists.",
+            detail=_DUPLICATE_EVENT_CODE_DETAIL,
         )
+
+
+def _commit_with_conflict_check(db: Session) -> None:
+    """Commit the current transaction and convert IntegrityError to HTTP 409."""
+    try:
+        db.commit()
+    except IntegrityError as exc:
+        db.rollback()
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail=_DUPLICATE_EVENT_CODE_DETAIL,
+        ) from exc
 
 
 def create_event(db: Session, payload: EventCreateRequest) -> Event:
@@ -44,15 +58,7 @@ def create_event(db: Session, payload: EventCreateRequest) -> Event:
 
     event = Event(**payload.model_dump())
     db.add(event)
-    try:
-        db.commit()
-    except IntegrityError as exc:
-        db.rollback()
-        raise HTTPException(
-            status_code=status.HTTP_409_CONFLICT,
-            detail="An event with this event_code already exists.",
-        ) from exc
-
+    _commit_with_conflict_check(db)
     db.refresh(event)
     return event
 
@@ -80,15 +86,7 @@ def update_event(
     for field_name, field_value in payload.model_dump().items():
         setattr(event, field_name, field_value)
 
-    try:
-        db.commit()
-    except IntegrityError as exc:
-        db.rollback()
-        raise HTTPException(
-            status_code=status.HTTP_409_CONFLICT,
-            detail="An event with this event_code already exists.",
-        ) from exc
-
+    _commit_with_conflict_check(db)
     db.refresh(event)
     return event
 

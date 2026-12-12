@@ -191,7 +191,29 @@ Copy-Item .env.example .env
 
 ## Screenshots
 
-Screenshots will be added under `screenshots/` (`login.png`, `register.png`, `events-dashboard.png`, `event-search.png`, `booking-modal.png`, `my-bookings.png`, `cancelled-booking.png`, `admin-dashboard.png`, `admin-create-event.png`, `mobile-dashboard.png`, `unauthorized-access.png`) once captured from the running application.
+### Authentication
+**Login Page**
+![Login Page](screenshots/login.png)
+
+**Registration Page**
+![Registration Page](screenshots/register.png)
+
+### User Workflows
+**Events Dashboard**
+![Events Dashboard](screenshots/event.png)
+
+**Ticket Booking Modal**
+![Book Event Modal](screenshots/bookevent.png)
+
+**My Bookings**
+![My Bookings](screenshots/mybookings.png)
+
+### Admin Workflows
+**Admin Dashboard**
+![Admin Dashboard](screenshots/admindashboard.png)
+
+**Create Event Modal**
+![Create Event Modal](screenshots/createevent.png)
 
 ---
 

@@ -80,8 +80,10 @@ Tool is running as a background task with task id: 096714da-ad86-4bd2-86f4-45e55
 Task Description: Get-ChildItem -Force; python --version; node --version; npm --version; git --version
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-4.log
 Log output:
-Python 3.14.6
-v24.18.0
+Python 3.14.6
+
+v24.18.0
+
 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -215,7 +217,8 @@ Duration: 12s
 Command exited with code 1.
 
 Command output:
-ERROR: Could not find a version that satisfies the requirement fastapi (from versions: none)
+ERROR: Could not find a version that satisfies the requirement fastapi (from versions: none)
+
 ERROR: No matching distribution found for fastapi
 
 ---
@@ -227,24 +230,42 @@ Tool is running as a background task with task id: 096714da-ad86-4bd2-86f4-45e55
 Task Description: backend\.venv\Scripts\python.exe -m pip install fastapi "uvicorn[standard]" sqlalchemy pyjwt "pwdlib[argon2]" "pydantic[email]" python-multipart pytest httpx pytest-cov
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-26.log
 Log output:
-Collecting fastapi
-  Downloading fastapi-0.167.0-py3-none-any.whl.metadata (27 kB)
-Collecting sqlalchemy
-  Downloading sqlalchemy-2.1.10-cp314-cp314-win_amd64.whl.metadata (9.9 kB)
-Collecting pyjwt
-  Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
-Collecting python-multipart
-  Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
-Collecting pytest
-  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
-Collecting httpx
-  Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
-Collecting pytest-cov
-  Downloading pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
-Collecting uvicorn[standard]
-  Downloading uvicorn-0.56.0-py3-none-any.whl.metadata (6.8 kB)
-Collecting pwdlib[argon2]
-  Downloading pwdlib-0.4.2-py3-none-any.whl.metadata (6.2 kB)
+Collecting fastapi
+
+  Downloading fastapi-0.167.0-py3-none-any.whl.metadata (27 kB)
+
+Collecting sqlalchemy
+
+  Downloading sqlalchemy-2.1.10-cp314-cp314-win_amd64.whl.metadata (9.9 kB)
+
+Collecting pyjwt
+
+  Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+
+Collecting python-multipart
+
+  Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+
+Collecting pytest
+
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+
+Collecting httpx
+
+  Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+
+Collecting pytest-cov
+
+  Downloading pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+
+Collecting uvicorn[standard]
+
+  Downloading uvicorn-0.56.0-py3-none-any.whl.metadata (6.8 kB)
+
+Collecting pwdlib[argon2]
+
+  Downloading pwdlib-0.4.2-py3-none-any.whl.metadata (6.2 kB)
+
 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -266,16 +287,26 @@ Status: RUNNING
 Log: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-26.log
 Log output:
 <truncated 114 lines>
-(80 kB)
-Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
-Using cached typing_inspection-0.4.5-py3-none-any.whl (14 kB)
-Using cached watchfiles-1.3.0-cp310-abi3-win_amd64.whl (290 kB)
-Using cached websockets-17.4-cp314-cp314-win_amd64.whl (219 kB)
-Downloading argon2_cffi_bindings-26.2.0-cp310-abi3-win_amd64.whl (25 kB)
-Using cached cffi-2.1.1-cp314-cp314-win_amd64.whl (187 kB)
-Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
-Using cached pycparser-3.12-py3-none-any.whl (62 kB)
-Installing collected packages: websockets, typing-extensions, pyyaml, python-multipart, python-dotenv, pyjwt, pygments, pycparser, pwdlib, pluggy, packaging, iniconfig, idna, httptools, h11, dnspython, coverage, colorama, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, sqlalchemy, pytest, pydantic-core, opentelemetry-api, httpcore, email-validator, cffi, anyio, watchfiles, starlette, pytest-cov, pydantic, httpx, argon2-cffi-bindings, fastapi, argon2-cffi
+(80 kB)
+
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+
+Using cached typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+
+Using cached watchfiles-1.3.0-cp310-abi3-win_amd64.whl (290 kB)
+
+Using cached websockets-17.4-cp314-cp314-win_amd64.whl (219 kB)
+
+Downloading argon2_cffi_bindings-26.2.0-cp310-abi3-win_amd64.whl (25 kB)
+
+Using cached cffi-2.1.1-cp314-cp314-win_amd64.whl (187 kB)
+
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+
+Installing collected packages: websockets, typing-extensions, pyyaml, python-multipart, python-dotenv, pyjwt, pygments, pycparser, pwdlib, pluggy, packaging, iniconfig, idna, httptools, h11, dnspython, coverage, colorama, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, sqlalchemy, pytest, pydantic-core, opentelemetry-api, httpcore, email-validator, cffi, anyio, watchfiles, starlette, pytest-cov, pydantic, httpx, argon2-cffi-bindings, fastapi, argon2-cffi
+
 
 Last progress: 1m9s ago
 
@@ -303,7 +334,8 @@ Duration: 10s
 Command exited with code 0.
 
 Command output:
-pytest 9.2.0
+pytest 9.2.0
+
 On branch main
 
 No commits yet
@@ -329,45 +361,84 @@ nothing added to commit but untracked files present (use "git add" to track)
 Created At: 2026-12-11T11:42:57+05:30
 Completed At: 2026-12-11T11:42:57+05:30
 Showing lines 1-40 of 40
-1: annotated-doc==0.0.7
-2: annotated-types==0.8.0
-3: anyio==4.16.0
-4: argon2-cffi==25.1.0
-5: argon2-cffi-bindings==26.2.0
-6: certifi==2026.11.20
-7: cffi==2.1.1
-8: click==8.5.1
-9: colorama==0.4.6
-10: coverage==7.18.0
-11: dnspython==2.9.2
-12: email-validator==2.4.0
-13: fastapi==0.167.0
-14: h11==0.16.0
-15: httpcore==1.0.9
-16: httptools==0.9.0
-17: httpx==0.29.0
-18: idna==3.22
-19: iniconfig==2.3.1
-20: opentelemetry-api==1.46.1
-21: packaging==26.4
-22: pluggy==1.7.0
-23: pwdlib==0.4.2
-24: pycparser==3.12
-25: pydantic==2.14.4
-26: pydantic_core==2.50.5
-27: Pygments==2.21.0
-28: PyJWT==2.15.1
-29: pytest==9.2.0
-30: pytest-cov==7.1.0
-31: python-dotenv==1.2.4
-32: python-multipart==0.0.34
-33: PyYAML==6.0.4
-34: SQLAlchemy==2.1.10
-35: starlette==1.10.0
-36: typing-inspection==0.4.5
-37: typing_extensions==4.16.0
-38: uvicorn==0.56.0
-39: watchfiles==1.3.0
+1: annotated-doc==0.0.7
+
+2: annotated-types==0.8.0
+
+3: anyio==4.16.0
+
+4: argon2-cffi==25.1.0
+
+5: argon2-cffi-bindings==26.2.0
+
+6: certifi==2026.11.20
+
+7: cffi==2.1.1
+
+8: click==8.5.1
+
+9: colorama==0.4.6
+
+10: coverage==7.18.0
+
+11: dnspython==2.9.2
+
+12: email-validator==2.4.0
+
+13: fastapi==0.167.0
+
+14: h11==0.16.0
+
+15: httpcore==1.0.9
+
+16: httptools==0.9.0
+
+17: httpx==0.29.0
+
+18: idna==3.22
+
+19: iniconfig==2.3.1
+
+20: opentelemetry-api==1.46.1
+
+21: packaging==26.4
+
+22: pluggy==1.7.0
+
+23: pwdlib==0.4.2
+
+24: pycparser==3.12
+
+25: pydantic==2.14.4
+
+26: pydantic_core==2.50.5
+
+27: Pygments==2.21.0
+
+28: PyJWT==2.15.1
+
+29: pytest==9.2.0
+
+30: pytest-cov==7.1.0
+
+31: python-dotenv==1.2.4
+
+32: python-multipart==0.0.34
+
+33: PyYAML==6.0.4
+
+34: SQLAlchemy==2.1.10
+
+35: starlette==1.10.0
+
+36: typing-inspection==0.4.5
+
+37: typing_extensions==4.16.0
+
+38: uvicorn==0.56.0
+
+39: watchfiles==1.3.0
+
 40: websockets==17.4
 
 ---
@@ -664,7 +735,7 @@ Command output:
  create mode 100644 screenshots/.gitkeep
  create mode 100644 test-reports/.gitkeep
 commit 4f3fbce4b3ffcc72c5b90b6404ab94bdcf80973f
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 11:51:51 2026 +0530
 
     chore: initialize project structure and backend dependencies
@@ -1016,37 +1087,68 @@ Duration: 11s
 Command exited with code 0.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 4 items
-
-tests/test_database.py::test_database_connectivity PASSED                [ 25%]
-tests/test_database.py::test_database_persistence_across_sessions PASSED [ 50%]
-tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 75%]
-tests/test_health.py::test_health_check_returns_ok PASSED                [100%]
-
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=============================== tests coverage ================================
-_______________ coverage: platform win32, python 3.14.6-final-0 _______________
-
-Name              Stmts   Miss  Cover   Missing
------------------------------------------------
-app\__init__.py       0      0   100%
-app\config.py        16      1    94%   16
-app\database.py      19      4    79%   33-37
-app\main.py          14      0   100%
------------------------------------------------
-TOTAL                49      5    90%
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 4 items
+
+
+
+tests/test_database.py::test_database_connectivity PASSED                [ 25%]
+
+tests/test_database.py::test_database_persistence_across_sessions PASSED [ 50%]
+
+tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 75%]
+
+tests/test_health.py::test_health_check_returns_ok PASSED                [100%]
+
+
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+=============================== tests coverage ================================
+
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+
+
+Name              Stmts   Miss  Cover   Missing
+
+-----------------------------------------------
+
+app\__init__.py       0      0   100%
+
+app\config.py        16      1    94%   16
+
+app\database.py      19      4    79%   33-37
+
+app\main.py          14      0   100%
+
+-----------------------------------------------
+
+TOTAL                49      5    90%
+
 ======================== 4 passed, 1 warning in 0.90s =========================
 
 ---
@@ -1070,20 +1172,34 @@ Untracked files:
 	backend/app/main.py
 
 nothing added to commit but untracked files present (use "git add" to track)
-
-
-    Directory: <WORKSPACE>\backend
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
-d-----        11-12-2026     11:55                .pytest_cache                                                        
-d-----        11-12-2026     11:39                .venv                                                                
-d-----        11-12-2026     11:55                app                                                                  
-d-----        11-12-2026     11:54                tests                                                                
--a----        11-12-2026     11:55          53248 .coverage                                                            
--a----        11-12-2026     11:55            234 .env.example                                                         
--a----        11-12-2026     11:54             42 pytest.ini                                                           
+
+
+
+
+    Directory: <WORKSPACE>\backend
+
+
+
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+
+----                 -------------         ------ ----                                                                 
+
+d-----        11-12-2026     11:55                .pytest_cache                                                        
+
+d-----        11-12-2026     11:39                .venv                                                                
+
+d-----        11-12-2026     11:55                app                                                                  
+
+d-----        11-12-2026     11:54                tests                                                                
+
+-a----        11-12-2026     11:55          53248 .coverage                                                            
+
+-a----        11-12-2026     11:55            234 .env.example                                                         
+
+-a----        11-12-2026     11:54             42 pytest.ini                                                           
+
 -a----        11-12-2026     11:43            756 requirements.txt
 
 ---
@@ -1152,37 +1268,68 @@ Duration: 10s
 Command exited with code 0.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 4 items
-
-tests/test_database.py::test_database_connectivity PASSED                [ 25%]
-tests/test_database.py::test_database_persistence_across_sessions PASSED [ 50%]
-tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 75%]
-tests/test_health.py::test_health_check_returns_ok PASSED                [100%]
-
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=============================== tests coverage ================================
-_______________ coverage: platform win32, python 3.14.6-final-0 _______________
-
-Name              Stmts   Miss  Cover   Missing
------------------------------------------------
-app\__init__.py       0      0   100%
-app\config.py        16      1    94%   16
-app\database.py      19      4    79%   33-37
-app\main.py          14      0   100%
------------------------------------------------
-TOTAL                49      5    90%
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 4 items
+
+
+
+tests/test_database.py::test_database_connectivity PASSED                [ 25%]
+
+tests/test_database.py::test_database_persistence_across_sessions PASSED [ 50%]
+
+tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 75%]
+
+tests/test_health.py::test_health_check_returns_ok PASSED                [100%]
+
+
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+=============================== tests coverage ================================
+
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+
+
+Name              Stmts   Miss  Cover   Missing
+
+-----------------------------------------------
+
+app\__init__.py       0      0   100%
+
+app\config.py        16      1    94%   16
+
+app\database.py      19      4    79%   33-37
+
+app\main.py          14      0   100%
+
+-----------------------------------------------
+
+TOTAL                49      5    90%
+
 ======================== 4 passed, 1 warning in 0.27s =========================
 
 ---
@@ -1247,7 +1394,7 @@ bb21be8 (HEAD -> main, origin/main) feat: initialize FastAPI app and persistent 
 08cec6d test: add failing tests for health endpoint and database setup
 4f3fbce chore: initialize project structure and backend dependencies
 commit bb21be8fb51c888abc1c9f8b4b24b81948697041
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 11:56:40 2026 +0530
 
     feat: initialize FastAPI app and persistent SQLite database configuration
@@ -1263,7 +1410,7 @@ Date:   Fri Dec 11 11:56:40 2026 +0530
  4 files changed, 119 insertions(+)
 
 commit 08cec6dbb4497028f825f75ef6e2c3370b9ae422
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 11:55:21 2026 +0530
 
     test: add failing tests for health endpoint and database setup
@@ -1505,53 +1652,98 @@ Duration: 15s
 Command exited with code 1.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 32 items
-
-tests/test_auth.py::test_register_user_success FAILED                    [  3%]
-tests/test_auth.py::test_register_duplicate_email_rejected FAILED        [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[] FAILED        [  9%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] FAILED [ 12%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] FAILED [ 15%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] FAILED  [ 18%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] FAILED [ 21%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] FAILED [ 25%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] FAILED [ 28%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] FAILED [ 31%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] FAILED [ 34%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[abcdefgh] FAILED [ 37%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[OnlyLettersHere] FAILED [ 40%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 32 items
+
+
+
+tests/test_auth.py::test_register_user_success FAILED                    [  3%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected FAILED        [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] FAILED        [  9%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] FAILED [ 12%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] FAILED [ 15%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] FAILED  [ 18%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] FAILED [ 21%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] FAILED [ 25%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] FAILED [ 28%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] FAILED [ 31%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] FAILED [ 34%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[abcdefgh] FAILED [ 37%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[OnlyLettersHere] FAILED [ 40%]
+
 tests/test_auth.py::test_register_missing_required_fields_rej
 <truncated 6221 bytes>
-_auth.py::test_register_invalid_email_rejected[alice@] - ass...
-FAILED tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid]
-FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[] - ...
-FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ]
-FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1]
-FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678]
-FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[abcdefgh]
-FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[OnlyLettersHere]
-FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload0]
-FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload1]
-FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload2]
-FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload3]
-FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload4]
-FAILED tests/test_auth.py::test_register_password_stored_as_secure_hash - ass...
-FAILED tests/test_auth.py::test_register_cannot_self_assign_admin_role - asse...
-FAILED tests/test_auth.py::test_register_and_login_responses_never_expose_password_hash
-FAILED tests/test_auth.py::test_login_success_returns_jwt_token - assert 404 ...
-FAILED tests/test_auth.py::test_login_incorrect_password_rejected - assert 40...
-FAILED tests/test_auth.py::test_login_unregistered_email_rejected - assert 40...
-FAILED tests/test_security.py::test_jwt_token_creation_and_validation - Modul...
-FAILED tests/test_security.py::test_jwt_expired_token_rejected - ModuleNotFou...
-FAILED tests/test_security.py::test_jwt_tampered_token_rejected - ModuleNotFo...
-FAILED tests/test_security.py::test_get_current_user_dependency_valid_and_invalid_tokens
+_auth.py::test_register_invalid_email_rejected[alice@] - ass...
+
+FAILED tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid]
+
+FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[] - ...
+
+FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ]
+
+FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1]
+
+FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678]
+
+FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[abcdefgh]
+
+FAILED tests/test_auth.py::test_register_weak_or_empty_password_rejected[OnlyLettersHere]
+
+FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload0]
+
+FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload1]
+
+FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload2]
+
+FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload3]
+
+FAILED tests/test_auth.py::test_register_missing_required_fields_rejected[incomplete_payload4]
+
+FAILED tests/test_auth.py::test_register_password_stored_as_secure_hash - ass...
+
+FAILED tests/test_auth.py::test_register_cannot_self_assign_admin_role - asse...
+
+FAILED tests/test_auth.py::test_register_and_login_responses_never_expose_password_hash
+
+FAILED tests/test_auth.py::test_login_success_returns_jwt_token - assert 404 ...
+
+FAILED tests/test_auth.py::test_login_incorrect_password_rejected - assert 40...
+
+FAILED tests/test_auth.py::test_login_unregistered_email_rejected - assert 40...
+
+FAILED tests/test_security.py::test_jwt_token_creation_and_validation - Modul...
+
+FAILED tests/test_security.py::test_jwt_expired_token_rejected - ModuleNotFou...
+
+FAILED tests/test_security.py::test_jwt_tampered_token_rejected - ModuleNotFo...
+
+FAILED tests/test_security.py::test_get_current_user_dependency_valid_and_invalid_tokens
+
 =================== 28 failed, 4 passed, 1 warning in 4.01s ===================
 
 ---
@@ -1771,17 +1963,28 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-170.log
 Log output:
 <truncated 30 lines>
-test_auth.py::test_register_and_login_responses_never_expose_password_hash PASSED [ 65%]
-tests/test_auth.py::test_login_success_returns_jwt_token PASSED          [ 68%]
-tests/test_auth.py::test_login_incorrect_password_rejected PASSED        [ 71%]
-tests/test_auth.py::test_login_unregistered_email_rejected PASSED        [ 75%]
-tests/test_database.py::test_database_connectivity PASSED                [ 78%]
-tests/test_database.py::test_database_persistence_across_sessions PASSED [ 81%]
-tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 84%]
-tests/test_health.py::test_health_check_returns_ok PASSED                [ 87%]
-tests/test_security.py::test_jwt_token_creation_and_validation PASSED    [ 90%]
-tests/test_security.py::test_jwt_expired_token_rejected PASSED           [ 93%]
-tests/test_security.py::test_jwt_tampered_token_rejected PASSED          [ 96%]
+test_auth.py::test_register_and_login_responses_never_expose_password_hash PASSED [ 65%]
+
+tests/test_auth.py::test_login_success_returns_jwt_token PASSED          [ 68%]
+
+tests/test_auth.py::test_login_incorrect_password_rejected PASSED        [ 71%]
+
+tests/test_auth.py::test_login_unregistered_email_rejected PASSED        [ 75%]
+
+tests/test_database.py::test_database_connectivity PASSED                [ 78%]
+
+tests/test_database.py::test_database_persistence_across_sessions PASSED [ 81%]
+
+tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 84%]
+
+tests/test_health.py::test_health_check_returns_ok PASSED                [ 87%]
+
+tests/test_security.py::test_jwt_token_creation_and_validation PASSED    [ 90%]
+
+tests/test_security.py::test_jwt_expired_token_rejected PASSED           [ 93%]
+
+tests/test_security.py::test_jwt_tampered_token_rejected PASSED          [ 96%]
+
 tests/test_security.py::test_get_current_user_dependency_valid_and_invalid_tokens 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -1943,17 +2146,28 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-190.log
 Log output:
 <truncated 30 lines>
-:test_register_and_login_responses_never_expose_password_hash PASSED [ 65%]
-tests/test_auth.py::test_login_success_returns_jwt_token PASSED          [ 68%]
-tests/test_auth.py::test_login_incorrect_password_rejected PASSED        [ 71%]
-tests/test_auth.py::test_login_unregistered_email_rejected PASSED        [ 75%]
-tests/test_database.py::test_database_connectivity PASSED                [ 78%]
-tests/test_database.py::test_database_persistence_across_sessions PASSED [ 81%]
-tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 84%]
-tests/test_health.py::test_health_check_returns_ok PASSED                [ 87%]
-tests/test_security.py::test_jwt_token_creation_and_validation PASSED    [ 90%]
-tests/test_security.py::test_jwt_expired_token_rejected PASSED           [ 93%]
-tests/test_security.py::test_jwt_tampered_token_rejected PASSED          [ 96%]
+:test_register_and_login_responses_never_expose_password_hash PASSED [ 65%]
+
+tests/test_auth.py::test_login_success_returns_jwt_token PASSED          [ 68%]
+
+tests/test_auth.py::test_login_incorrect_password_rejected PASSED        [ 71%]
+
+tests/test_auth.py::test_login_unregistered_email_rejected PASSED        [ 75%]
+
+tests/test_database.py::test_database_connectivity PASSED                [ 78%]
+
+tests/test_database.py::test_database_persistence_across_sessions PASSED [ 81%]
+
+tests/test_database.py::test_testing_database_is_isolated_from_application_database PASSED [ 84%]
+
+tests/test_health.py::test_health_check_returns_ok PASSED                [ 87%]
+
+tests/test_security.py::test_jwt_token_creation_and_validation PASSED    [ 90%]
+
+tests/test_security.py::test_jwt_expired_token_rejected PASSED           [ 93%]
+
+tests/test_security.py::test_jwt_tampered_token_rejected PASSED          [ 96%]
+
 tests/test_security.py::test_get_current_user_dependency_valid_and_invalid_tokens PASSED [100%]
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -2089,7 +2303,7 @@ bb21be8 feat: initialize FastAPI app and persistent SQLite database configuratio
 08cec6d test: add failing tests for health endpoint and database setup
 4f3fbce chore: initialize project structure and backend dependencies
 commit 2292640fb2ea8e72f180feaf9b30c99fc798020f
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 12:15:49 2026 +0530
 
     refactor: deduplicate email normalization, user lookup, and token subject checks
@@ -2104,7 +2318,7 @@ Date:   Fri Dec 11 12:15:49 2026 +0530
  3 files changed, 27 insertions(+), 33 deletions(-)
 
 commit 9f9e73f821bcf249b625cc2bed36578d67f5f13f
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 12:14:23 2026 +0530
 
     feat: implement user registration, login, and JWT authentication
@@ -2132,7 +2346,7 @@ Date:   Fri Dec 11 12:14:23 2026 +0530
  16 files changed, 408 insertions(+), 3 deletions(-)
 
 commit fb5c24478bcc30beac37243babaee802a58232b3
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 12:07:13 2026 +0530
 
     test: add failing tests for user registration, login, and JWT security
@@ -2232,17 +2446,28 @@ Tool is running as a background task with task id: 096714da-ad86-4bd2-86f4-45e55
 Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app --cov-report=term-missing; $code = $LASTEXITCODE; Pop-Location; exit $code
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-220.log
 Log output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 32 items
-
-tests/test_auth.py::test_register_user_success PASSED                    [  3%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  6%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 32 items
+
+
+
+tests/test_auth.py::test_register_user_success PASSED                    [  3%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  6%]
+
 tests/test_auth.py::test_register_invalid_email_rejected[] 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -2718,66 +2943,124 @@ Completed At: 2026-12-11T12:27:13+05:30
 Command exited with code 1.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 46 items
-
-tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password FAILED [  2%]
-tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email FAILED [  4%]
-tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user FAILED [  6%]
-tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass FAILED [  8%]
-tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag FAILED [ 10%]
-tests/test_auth.py::test_register_user_success PASSED                    [ 13%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [ 15%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [ 17%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [ 19%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 21%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 23%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 26%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 28%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 30%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 32%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] PASSED [ 34%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 46 items
+
+
+
+tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password FAILED [  2%]
+
+tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email FAILED [  4%]
+
+tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user FAILED [  6%]
+
+tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass FAILED [  8%]
+
+tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag FAILED [ 10%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [ 13%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [ 15%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [ 17%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [ 19%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 21%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 23%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 26%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 28%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 30%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 32%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] PASSED [ 34%]
+
 tests/test_auth.py::test_register_weak_or_empty_p
 <truncated 5200 bytes>
-ates_admin_using_getpass(
-        monkeypatch: pytest.MonkeyPatch,
-        test_session_factory: sessionmaker[Session],
-    ) -> None:
-        """CLI admin script should prompt securely with getpass and persist admin."""
->       from app.scripts import create_admin
-E       ModuleNotFoundError: No module named 'app.scripts'
-
-tests\test_admin_creation.py:95: ModuleNotFoundError
-_____________ test_admin_cli_script_does_not_accept_password_flag _____________
-
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000196207EDF30>
-
-    def test_admin_cli_script_does_not_accept_password_flag(
-        monkeypatch: pytest.MonkeyPatch,
-    ) -> None:
-        """CLI admin script must reject passing passwords via command-line arguments."""
->       from app.scripts import create_admin
-E       ModuleNotFoundError: No module named 'app.scripts'
-
-tests\test_admin_creation.py:126: ModuleNotFoundError
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=========================== short test summary info ===========================
-FAILED tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password
-FAILED tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email
-FAILED tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user
-FAILED tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass
-FAILED tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag
+ates_admin_using_getpass(
+
+        monkeypatch: pytest.MonkeyPatch,
+
+        test_session_factory: sessionmaker[Session],
+
+    ) -> None:
+
+        """CLI admin script should prompt securely with getpass and persist admin."""
+
+>       from app.scripts import create_admin
+
+E       ModuleNotFoundError: No module named 'app.scripts'
+
+
+
+tests\test_admin_creation.py:95: ModuleNotFoundError
+
+_____________ test_admin_cli_script_does_not_accept_password_flag _____________
+
+
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000196207EDF30>
+
+
+
+    def test_admin_cli_script_does_not_accept_password_flag(
+
+        monkeypatch: pytest.MonkeyPatch,
+
+    ) -> None:
+
+        """CLI admin script must reject passing passwords via command-line arguments."""
+
+>       from app.scripts import create_admin
+
+E       ModuleNotFoundError: No module named 'app.scripts'
+
+
+
+tests\test_admin_creation.py:126: ModuleNotFoundError
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+=========================== short test summary info ===========================
+
+FAILED tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password
+
+FAILED tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email
+
+FAILED tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user
+
+FAILED tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass
+
+FAILED tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag
+
 =================== 5 failed, 41 passed, 1 warning in 3.14s ===================
 
 ---
@@ -2881,7 +3164,8 @@ Completed At: 2026-12-11T12:28:14+05:30
 Command exited with code 0.
 
 Command output:
-created
+created
+
 On branch main
 Your branch is ahead of 'origin/main' by 1 commit.
   (use "git push" to publish your local commits)
@@ -2918,66 +3202,124 @@ Duration: 14s
 Command exited with code 0.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 46 items
-
-tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  2%]
-tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  4%]
-tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  6%]
-tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  8%]
-tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [ 10%]
-tests/test_auth.py::test_register_user_success PASSED                    [ 13%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [ 15%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [ 17%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [ 19%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 21%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 23%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 26%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 28%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 30%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 32%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] PASSED [ 34%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 46 items
+
+
+
+tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  4%]
+
+tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  6%]
+
+tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  8%]
+
+tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [ 10%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [ 13%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [ 15%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [ 17%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [ 19%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 21%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 23%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 26%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 28%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 30%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 32%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] PASSED [ 34%]
+
 tests/test_auth.py::test_register_w
 <truncated 2580 bytes>
-endency_valid_and_invalid_tokens PASSED [100%]
-
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=============================== tests coverage ================================
-_______________ coverage: platform win32, python 3.14.6-final-0 _______________
-
-Name                           Stmts   Miss  Cover   Missing
-------------------------------------------------------------
-app\__init__.py                    0      0   100%
-app\config.py                     28      5    82%   22, 30-35, 38
-app\core\__init__.py               0      0   100%
-app\core\security.py              20      0   100%
-app\database.py                   22      6    73%   33-35, 40-44
-app\dependencies\__init__.py       0      0   100%
-app\dependencies\auth.py          33      1    97%   36
-app\main.py                       22      0   100%
-app\models\__init__.py             2      0   100%
-app\models\user.py                12      0   100%
-app\routers\__init__.py            0      0   100%
-app\routers\auth.py               14      0   100%
-app\schemas\__init__.py            0      0   100%
-app\schemas\auth.py               43      3    93%   16, 37, 68
-app\scripts\__init__.py            0      0   100%
-app\scripts\create_admin.py       42     10    76%   35, 49-50, 61-69, 78
-app\services\__init__.py           0      0   100%
-app\services\auth_service.py      34      3    91%   45-47
-------------------------------------------------------------
-TOTAL                            272     28    90%
+endency_valid_and_invalid_tokens PASSED [100%]
+
+
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+=============================== tests coverage ================================
+
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+
+
+Name                           Stmts   Miss  Cover   Missing
+
+------------------------------------------------------------
+
+app\__init__.py                    0      0   100%
+
+app\config.py                     28      5    82%   22, 30-35, 38
+
+app\core\__init__.py               0      0   100%
+
+app\core\security.py              20      0   100%
+
+app\database.py                   22      6    73%   33-35, 40-44
+
+app\dependencies\__init__.py       0      0   100%
+
+app\dependencies\auth.py          33      1    97%   36
+
+app\main.py                       22      0   100%
+
+app\models\__init__.py             2      0   100%
+
+app\models\user.py                12      0   100%
+
+app\routers\__init__.py            0      0   100%
+
+app\routers\auth.py               14      0   100%
+
+app\schemas\__init__.py            0      0   100%
+
+app\schemas\auth.py               43      3    93%   16, 37, 68
+
+app\scripts\__init__.py            0      0   100%
+
+app\scripts\create_admin.py       42     10    76%   35, 49-50, 61-69, 78
+
+app\services\__init__.py           0      0   100%
+
+app\services\auth_service.py      34      3    91%   45-47
+
+------------------------------------------------------------
+
+TOTAL                            272     28    90%
+
 ======================== 46 passed, 1 warning in 6.13s ========================
 
 ---
@@ -3049,64 +3391,120 @@ Your branch is ahead of 'origin/main' by 2 commits.
   (use "git push" to publish your local commits)
 
 nothing to commit, working tree clean
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 46 items
-
-tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  2%]
-tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  4%]
-tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  6%]
-tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  8%]
-tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [ 10%]
-tests/test_auth.py::test_register_user_success PASSED                    [ 13%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [ 15%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [ 17%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [ 19%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 21%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 23%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 26%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 28%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 30%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 46 items
+
+
+
+tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  4%]
+
+tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  6%]
+
+tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  8%]
+
+tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [ 10%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [ 13%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [ 15%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [ 17%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [ 19%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 21%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 23%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 26%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 28%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 30%]
+
 tests/test_auth.py::test_register_weak_or_empty_password_rej
 <truncated 2735 bytes>
-endency_valid_and_invalid_tokens PASSED [100%]
-
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=============================== tests coverage ================================
-_______________ coverage: platform win32, python 3.14.6-final-0 _______________
-
-Name                           Stmts   Miss  Cover   Missing
-------------------------------------------------------------
-app\__init__.py                    0      0   100%
-app\config.py                     28      5    82%   22, 30-35, 38
-app\core\__init__.py               0      0   100%
-app\core\security.py              20      0   100%
-app\database.py                   22      6    73%   33-35, 40-44
-app\dependencies\__init__.py       0      0   100%
-app\dependencies\auth.py          33      1    97%   36
-app\main.py                       22      0   100%
-app\models\__init__.py             2      0   100%
-app\models\user.py                12      0   100%
-app\routers\__init__.py            0      0   100%
-app\routers\auth.py               14      0   100%
-app\schemas\__init__.py            0      0   100%
-app\schemas\auth.py               43      3    93%   16, 37, 68
-app\scripts\__init__.py            0      0   100%
-app\scripts\create_admin.py       42     10    76%   35, 49-50, 61-69, 78
-app\services\__init__.py           0      0   100%
-app\services\auth_service.py      34      3    91%   45-47
-------------------------------------------------------------
-TOTAL                            272     28    90%
+endency_valid_and_invalid_tokens PASSED [100%]
+
+
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+=============================== tests coverage ================================
+
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+
+
+Name                           Stmts   Miss  Cover   Missing
+
+------------------------------------------------------------
+
+app\__init__.py                    0      0   100%
+
+app\config.py                     28      5    82%   22, 30-35, 38
+
+app\core\__init__.py               0      0   100%
+
+app\core\security.py              20      0   100%
+
+app\database.py                   22      6    73%   33-35, 40-44
+
+app\dependencies\__init__.py       0      0   100%
+
+app\dependencies\auth.py          33      1    97%   36
+
+app\main.py                       22      0   100%
+
+app\models\__init__.py             2      0   100%
+
+app\models\user.py                12      0   100%
+
+app\routers\__init__.py            0      0   100%
+
+app\routers\auth.py               14      0   100%
+
+app\schemas\__init__.py            0      0   100%
+
+app\schemas\auth.py               43      3    93%   16, 37, 68
+
+app\scripts\__init__.py            0      0   100%
+
+app\scripts\create_admin.py       42     10    76%   35, 49-50, 61-69, 78
+
+app\services\__init__.py           0      0   100%
+
+app\services\auth_service.py      34      3    91%   45-47
+
+------------------------------------------------------------
+
+TOTAL                            272     28    90%
+
 ======================== 46 passed, 1 warning in 5.62s ========================
 
 ---
@@ -3176,7 +3574,7 @@ bb21be8 feat: initialize FastAPI app and persistent SQLite database configuratio
 08cec6d test: add failing tests for health endpoint and database setup
 4f3fbce chore: initialize project structure and backend dependencies
 commit c413c15fd7c5f7de7900ab0c9cd27ff82974da6c
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 12:29:10 2026 +0530
 
     feat: add RBAC admin dependency, secure CLI admin script, and docs
@@ -3193,7 +3591,7 @@ Date:   Fri Dec 11 12:29:10 2026 +0530
  5 files changed, 118 insertions(+), 3 deletions(-)
 
 commit 91efcf752f80080b135901127459db7e079acf2d
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 12:27:49 2026 +0530
 
     test: add RBAC authorization and admin creation tests
@@ -3455,16 +3853,26 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v; $code = 
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-292.log
 Log output:
 <truncated 68 lines>
-lean_seat_counts_rejected[True] FAILED [ 61%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[False] FAILED [ 62%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10] FAILED [ 63%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[not-a-date] FAILED [ 64%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[2026-13-45T10:00:00Z] FAILED [ 65%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[25/12/2026 18:00] FAILED [ 66%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[] FAILED [ 67%]
-tests/test_events.py::test_authenticated_user_retrieves_upcoming_events_excluding_past_events FAILED [ 68%]
-tests/test_events.py::test_admin_updates_event_with_same_and_new_details FAILED [ 69%]
-tests/test_events.py::test_updating_event_to_another_events_code_rejected_without_mutation FAILED [ 70%]
+lean_seat_counts_rejected[True] FAILED [ 61%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[False] FAILED [ 62%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10] FAILED [ 63%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[not-a-date] FAILED [ 64%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[2026-13-45T10:00:00Z] FAILED [ 65%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[25/12/2026 18:00] FAILED [ 66%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[] FAILED [ 67%]
+
+tests/test_events.py::test_authenticated_user_retrieves_upcoming_events_excluding_past_events FAILED [ 68%]
+
+tests/test_events.py::test_admin_updates_event_with_same_and_new_details FAILED [ 69%]
+
+tests/test_events.py::test_updating_event_to_another_events_code_rejected_without_mutation FAILED [ 70%]
+
 tests/test_events.py::test_normal_user_cannot_update_or_delete_event 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -3623,16 +4031,26 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-317.log
 Log output:
 <truncated 59 lines>
-cted[available_seats] PASSED [ 52%]
-tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[-0.01] PASSED [ 53%]
-tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[-50] PASSED [ 54%]
-tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[-10.00] PASSED [ 55%]
-tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[True] PASSED [ 56%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[-1] PASSED [ 57%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[-100] PASSED [ 58%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10.5] PASSED [ 59%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10.0] PASSED [ 60%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[True] PASSED [ 61%]
+cted[available_seats] PASSED [ 52%]
+
+tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[-0.01] PASSED [ 53%]
+
+tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[-50] PASSED [ 54%]
+
+tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[-10.00] PASSED [ 55%]
+
+tests/test_events.py::test_negative_or_boolean_ticket_prices_rejected[True] PASSED [ 56%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[-1] PASSED [ 57%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[-100] PASSED [ 58%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10.5] PASSED [ 59%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10.0] PASSED [ 60%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[True] PASSED [ 61%]
+
 tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[False] PASSED [ 62%]
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -3737,20 +4155,34 @@ Tool is running as a background task with task id: 096714da-ad86-4bd2-86f4-45e55
 Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app --cov-report=term-missing; $code = $LASTEXITCODE; Pop-Location; exit $code
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-333.log
 Log output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 96 items
-
-tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  1%]
-tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  2%]
-tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  3%]
-tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  4%]
-tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  5%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 96 items
+
+
+
+tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  1%]
+
+tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  3%]
+
+tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  4%]
+
+tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  5%]
+
 tests/test_auth.py::test_register_user_success 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -3870,7 +4302,7 @@ bb21be8 feat: initialize FastAPI app and persistent SQLite database configuratio
 08cec6d test: add failing tests for health endpoint and database setup
 4f3fbce chore: initialize project structure and backend dependencies
 commit 0a9aa07c3f3650aee403d41123b1a51e40880031
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:22:25 2026 +0530
 
     refactor: extract shared transaction conflict handler and harden Decimal binding
@@ -3884,7 +4316,7 @@ Date:   Fri Dec 11 14:22:25 2026 +0530
  2 files changed, 17 insertions(+), 18 deletions(-)
 
 commit f0d88ef1799387309fda3c9ae9847a2881a7ba2e
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:20:10 2026 +0530
 
     feat: implement event management model, schemas, service, and endpoints
@@ -3904,7 +4336,7 @@ Date:   Fri Dec 11 14:20:10 2026 +0530
  8 files changed, 486 insertions(+), 1 deletion(-)
 
 commit 92b54224fa5e5aa69fb492b469504b38ed17cc60
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:18:18 2026 +0530
 
     test: add failing tests for event management CRUD and seat allocation
@@ -3960,17 +4392,28 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-357.log
 Log output:
 <truncated 14 lines>
-n.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  5%]
-tests/test_auth.py::test_register_user_success PASSED                    [  6%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  7%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  8%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  9%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 10%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 11%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 12%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 13%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 14%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 15%]
+n.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  5%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [  6%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  7%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  8%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  9%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [ 10%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [ 11%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 12%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 13%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 14%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 15%]
+
 tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -4201,8 +4644,10 @@ Completed At: 2026-12-11T14:27:18+05:30
 Command exited with code 0.
 
 Command output:
-SELECT events.id, events.event_code, events.name, events.venue, events.category, events.date_time, events.ticket_price, events.available_seats, events.created_at, events.updated_at 
-FROM events 
+SELECT events.id, events.event_code, events.name, events.venue, events.category, events.date_time, events.ticket_price, events.available_seats, events.created_at, events.updated_at 
+
+FROM events 
+
 WHERE (lower(events.name) LIKE '%' || lower(:name_1) || '%' ESCAPE '/')
 
 ---
@@ -4241,49 +4686,90 @@ Here is a preview with the middle of the output truncated:
 Command exited with code 1.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 21 items
-
-tests/test_event_search.py::test_unauthenticated_search_returns_401 FAILED [  4%]
-tests/test_event_search.py::test_search_without_filters_returns_all_upcoming_events_chronologically FAILED [  9%]
-tests/test_event_search.py::test_search_by_name_partial_and_case_insensitive FAILED [ 14%]
-tests/test_event_search.py::test_search_by_venue_partial_and_case_insensitive FAILED [ 19%]
-tests/test_event_search.py::test_search_by_category_case_insensitive FAILED [ 23%]
-tests/test_event_search.py::test_search_by_min_max_and_price_range_with_exact_decimal_boundaries FAILED [ 28%]
-tests/test_event_search.py::test_search_by_start_date_end_date_and_date_range FAILED [ 33%]
-tests/test_event_search.py::test_search_date_only_boundaries_and_past_start_date_still_excludes_past_events FAILED [ 38%]
-tests/test_event_search.py::test_search_multiple_filters_combined_with_and_logic FAILED [ 42%]
-tests/test_event_search.py::test_search_no_matches_returns_empty_list FAILED [ 47%]
-tests/test_event_search.py::test_search_blank_text_parameters_handled_consistently FAILED [ 52%]
-tests/test_event_search.py::test_search_special_characters_and_sql_injection_inputs_handled_safely FAILED [ 57%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 21 items
+
+
+
+tests/test_event_search.py::test_unauthenticated_search_returns_401 FAILED [  4%]
+
+tests/test_event_search.py::test_search_without_filters_returns_all_upcoming_events_chronologically FAILED [  9%]
+
+tests/test_event_search.py::test_search_by_name_partial_and_case_insensitive FAILED [ 14%]
+
+tests/test_event_search.py::test_search_by_venue_partial_and_case_insensitive FAILED [ 19%]
+
+tests/test_event_search.py::test_search_by_category_case_insensitive FAILED [ 23%]
+
+tests/test_event_search.py::test_search_by_min_max_and_price_range_with_exact_decimal_boundaries FAILED [ 28%]
+
+tests/test_event_search.py::test_search_by_start_date_end_date_and_date_range FAILED [ 33%]
+
+tests/test_event_search.py::test_search_date_only_boundaries_and_past_start_date_still_excludes_past_events FAILED [ 38%]
+
+tests/test_event_search.py::test_search_multiple_filters_combined_with_and_logic FAILED [ 42%]
+
+tests/test_event_search.py::test_search_no_matches_returns_empty_list FAILED [ 47%]
+
+tests/test_event_search.py::test_search_blank_text_parameters_handled_consistently FAILED [ 52%]
+
+tests/test_event_search.py::test_search_special_characters_and_sql_injection_inputs_handled_safely FAILED [ 57%]
+
 tests/test_event_search.py::test_sea
 <truncated 6221 bytes>
-tests/test_event_search.py::test_unauthenticated_search_returns_401 - ...
-FAILED tests/test_event_search.py::test_search_without_filters_returns_all_upcoming_events_chronologically
-FAILED tests/test_event_search.py::test_search_by_name_partial_and_case_insensitive
-FAILED tests/test_event_search.py::test_search_by_venue_partial_and_case_insensitive
-FAILED tests/test_event_search.py::test_search_by_category_case_insensitive
-FAILED tests/test_event_search.py::test_search_by_min_max_and_price_range_with_exact_decimal_boundaries
-FAILED tests/test_event_search.py::test_search_by_start_date_end_date_and_date_range
-FAILED tests/test_event_search.py::test_search_date_only_boundaries_and_past_start_date_still_excludes_past_events
-FAILED tests/test_event_search.py::test_search_multiple_filters_combined_with_and_logic
-FAILED tests/test_event_search.py::test_search_no_matches_returns_empty_list
-FAILED tests/test_event_search.py::test_search_blank_text_parameters_handled_consistently
-FAILED tests/test_event_search.py::test_search_special_characters_and_sql_injection_inputs_handled_safely
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params0]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params1]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params2]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params3]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params4]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params5]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params6]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params7]
-FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params8]
+tests/test_event_search.py::test_unauthenticated_search_returns_401 - ...
+
+FAILED tests/test_event_search.py::test_search_without_filters_returns_all_upcoming_events_chronologically
+
+FAILED tests/test_event_search.py::test_search_by_name_partial_and_case_insensitive
+
+FAILED tests/test_event_search.py::test_search_by_venue_partial_and_case_insensitive
+
+FAILED tests/test_event_search.py::test_search_by_category_case_insensitive
+
+FAILED tests/test_event_search.py::test_search_by_min_max_and_price_range_with_exact_decimal_boundaries
+
+FAILED tests/test_event_search.py::test_search_by_start_date_end_date_and_date_range
+
+FAILED tests/test_event_search.py::test_search_date_only_boundaries_and_past_start_date_still_excludes_past_events
+
+FAILED tests/test_event_search.py::test_search_multiple_filters_combined_with_and_logic
+
+FAILED tests/test_event_search.py::test_search_no_matches_returns_empty_list
+
+FAILED tests/test_event_search.py::test_search_blank_text_parameters_handled_consistently
+
+FAILED tests/test_event_search.py::test_search_special_characters_and_sql_injection_inputs_handled_safely
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params0]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params1]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params2]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params3]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params4]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params5]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params6]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params7]
+
+FAILED tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params8]
+
 ======================== 21 failed, 1 warning in 3.03s ========================
 
 ---
@@ -4599,16 +5085,26 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-393.log
 Log output:
 <truncated 61 lines>
-tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params8] PASSED [ 45%]
-tests/test_events.py::test_admin_creates_event_successfully PASSED       [ 46%]
-tests/test_events.py::test_admin_can_create_sold_out_event_with_zero_seats PASSED [ 47%]
-tests/test_events.py::test_normal_user_cannot_create_event PASSED        [ 47%]
-tests/test_events.py::test_unauthenticated_requests_rejected_on_all_event_endpoints PASSED [ 48%]
-tests/test_events.py::test_duplicate_event_code_rejected PASSED          [ 49%]
-tests/test_events.py::test_blank_required_event_fields_rejected[field_override0] PASSED [ 50%]
-tests/test_events.py::test_blank_required_event_fields_rejected[field_override1] PASSED [ 51%]
-tests/test_events.py::test_blank_required_event_fields_rejected[field_override2] PASSED [ 52%]
-tests/test_events.py::test_blank_required_event_fields_rejected[field_override3] PASSED [ 52%]
+tests/test_event_search.py::test_search_rejects_invalid_price_and_date_filters[params8] PASSED [ 45%]
+
+tests/test_events.py::test_admin_creates_event_successfully PASSED       [ 46%]
+
+tests/test_events.py::test_admin_can_create_sold_out_event_with_zero_seats PASSED [ 47%]
+
+tests/test_events.py::test_normal_user_cannot_create_event PASSED        [ 47%]
+
+tests/test_events.py::test_unauthenticated_requests_rejected_on_all_event_endpoints PASSED [ 48%]
+
+tests/test_events.py::test_duplicate_event_code_rejected PASSED          [ 49%]
+
+tests/test_events.py::test_blank_required_event_fields_rejected[field_override0] PASSED [ 50%]
+
+tests/test_events.py::test_blank_required_event_fields_rejected[field_override1] PASSED [ 51%]
+
+tests/test_events.py::test_blank_required_event_fields_rejected[field_override2] PASSED [ 52%]
+
+tests/test_events.py::test_blank_required_event_fields_rejected[field_override3] PASSED [ 52%]
+
 tests/test_events.py::test_blank_required_event_fields_rejected[field_override4] 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -4681,17 +5177,28 @@ Task Description: git status; Push-Location backend; .\.venv\Scripts\pytest.exe 
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-405.log
 Log output:
 <truncated 20 lines>
-::test_register_user_success PASSED                    [  5%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  5%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  7%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  8%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  9%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 10%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 11%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 11%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 12%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] PASSED [ 13%]
+::test_register_user_success PASSED                    [  5%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  5%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  7%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  8%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  9%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [ 10%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [ 11%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [ 11%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 12%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] PASSED [ 13%]
+
 tests/test_auth.py::test_register_weak_or_empty_password_rejected[abcdefgh] 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -4758,7 +5265,7 @@ bb21be8 feat: initialize FastAPI app and persistent SQLite database configuratio
 08cec6d test: add failing tests for health endpoint and database setup
 4f3fbce chore: initialize project structure and backend dependencies
 commit 23006a88a5616552c21db241b326f41d39065cd7
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:30:12 2026 +0530
 
     feat: implement event search endpoint with database-level filtering
@@ -4774,7 +5281,7 @@ Date:   Fri Dec 11 14:30:12 2026 +0530
  4 files changed, 154 insertions(+), 9 deletions(-)
 
 commit 6ebe07e36d5b179b6a09cf946f5cf1346b963103
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:28:25 2026 +0530
 
     test: add failing tests for event search and filtering
@@ -5046,46 +5553,84 @@ Here is a preview with the middle of the output truncated:
 Command exited with code 1.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 20 items
-
-tests/test_bookings.py::test_authenticated_user_books_single_ticket_successfully FAILED [  5%]
-tests/test_bookings.py::test_authenticated_user_books_multiple_tickets_and_all_remaining_seats FAILED [ 10%]
-tests/test_bookings.py::test_booking_more_than_available_or_sold_out_rejected_without_changes FAILED [ 15%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload0] FAILED [ 20%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload1] FAILED [ 25%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload2] FAILED [ 30%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload3] FAILED [ 35%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload4] FAILED [ 40%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload5] FAILED [ 45%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6] FAILED [ 50%]
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 20 items
+
+
+
+tests/test_bookings.py::test_authenticated_user_books_single_ticket_successfully FAILED [  5%]
+
+tests/test_bookings.py::test_authenticated_user_books_multiple_tickets_and_all_remaining_seats FAILED [ 10%]
+
+tests/test_bookings.py::test_booking_more_than_available_or_sold_out_rejected_without_changes FAILED [ 15%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload0] FAILED [ 20%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload1] FAILED [ 25%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload2] FAILED [ 30%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload3] FAILED [ 35%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload4] FAILED [ 40%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload5] FAILED [ 45%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6] FAILED [ 50%]
+
 tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[ba
 <truncated 6221 bytes>
-==
-FAILED tests/test_bookings.py::test_authenticated_user_books_single_ticket_successfully
-FAILED tests/test_bookings.py::test_authenticated_user_books_multiple_tickets_and_all_remaining_seats
-FAILED tests/test_bookings.py::test_booking_more_than_available_or_sold_out_rejected_without_changes
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload0]
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload1]
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload2]
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload3]
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload4]
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload5]
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6]
-FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload7]
-FAILED tests/test_bookings.py::test_booking_past_or_started_event_rejected_without_changes
-FAILED tests/test_bookings.py::test_unauthenticated_booking_and_history_requests_return_401
-FAILED tests/test_bookings.py::test_booking_ignores_client_supplied_user_id_and_preserves_booking_price_after_event_update
-FAILED tests/test_bookings.py::test_failed_booking_insertion_rolls_back_seat_decrement
-FAILED tests/test_bookings.py::test_personal_booking_history_isolation_empty_state_and_persistence
-FAILED tests/test_bookings.py::test_event_deletion_and_put_seat_overwrite_protected_once_bookings_exist
-FAILED tests/test_bookings.py::test_concurrent_bookings_cannot_oversell_available_seats
-FAILED tests/test_bookings.py::test_concurrent_bookings_and_admin_add_seats_preserve_consistency
+==
+
+FAILED tests/test_bookings.py::test_authenticated_user_books_single_ticket_successfully
+
+FAILED tests/test_bookings.py::test_authenticated_user_books_multiple_tickets_and_all_remaining_seats
+
+FAILED tests/test_bookings.py::test_booking_more_than_available_or_sold_out_rejected_without_changes
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload0]
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload1]
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload2]
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload3]
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload4]
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload5]
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6]
+
+FAILED tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload7]
+
+FAILED tests/test_bookings.py::test_booking_past_or_started_event_rejected_without_changes
+
+FAILED tests/test_bookings.py::test_unauthenticated_booking_and_history_requests_return_401
+
+FAILED tests/test_bookings.py::test_booking_ignores_client_supplied_user_id_and_preserves_booking_price_after_event_update
+
+FAILED tests/test_bookings.py::test_failed_booking_insertion_rolls_back_seat_decrement
+
+FAILED tests/test_bookings.py::test_personal_booking_history_isolation_empty_state_and_persistence
+
+FAILED tests/test_bookings.py::test_event_deletion_and_put_seat_overwrite_protected_once_bookings_exist
+
+FAILED tests/test_bookings.py::test_concurrent_bookings_cannot_oversell_available_seats
+
+FAILED tests/test_bookings.py::test_concurrent_bookings_and_admin_add_seats_preserve_consistency
+
 =================== 19 failed, 1 passed, 1 warning in 4.22s ===================
 
 ---
@@ -5394,15 +5939,24 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-459.log
 Log output:
 <truncated 47 lines>
-_rejected_without_changes[bad_payload5] PASSED [ 27%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6] PASSED [ 28%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload7] PASSED [ 29%]
-tests/test_bookings.py::test_booking_nonexistent_event_returns_404 PASSED [ 29%]
-tests/test_bookings.py::test_booking_past_or_started_event_rejected_without_changes PASSED [ 30%]
-tests/test_bookings.py::test_unauthenticated_booking_and_history_requests_return_401 PASSED [ 31%]
-tests/test_bookings.py::test_booking_ignores_client_supplied_user_id_and_preserves_booking_price_after_event_update PASSED [ 32%]
-tests/test_bookings.py::test_failed_booking_insertion_rolls_back_seat_decrement PASSED [ 32%]
-tests/test_bookings.py::test_personal_booking_history_isolation_empty_state_and_persistence PASSED [ 33%]
+_rejected_without_changes[bad_payload5] PASSED [ 27%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6] PASSED [ 28%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload7] PASSED [ 29%]
+
+tests/test_bookings.py::test_booking_nonexistent_event_returns_404 PASSED [ 29%]
+
+tests/test_bookings.py::test_booking_past_or_started_event_rejected_without_changes PASSED [ 30%]
+
+tests/test_bookings.py::test_unauthenticated_booking_and_history_requests_return_401 PASSED [ 31%]
+
+tests/test_bookings.py::test_booking_ignores_client_supplied_user_id_and_preserves_booking_price_after_event_update PASSED [ 32%]
+
+tests/test_bookings.py::test_failed_booking_insertion_rolls_back_seat_decrement PASSED [ 32%]
+
+tests/test_bookings.py::test_personal_booking_history_isolation_empty_state_and_persistence PASSED [ 33%]
+
 tests/test_bookings.py::test_event_deletion_and_put_seat_overwrite_protected_once_bookings_exist 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -5485,15 +6039,24 @@ Task Description: git status; Push-Location backend; .\.venv\Scripts\pytest.exe 
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-471.log
 Log output:
 <truncated 50 lines>
-ut_changes[bad_payload3] PASSED [ 26%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload4] PASSED [ 27%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload5] PASSED [ 27%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6] PASSED [ 28%]
-tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload7] PASSED [ 29%]
-tests/test_bookings.py::test_booking_nonexistent_event_returns_404 PASSED [ 29%]
-tests/test_bookings.py::test_booking_past_or_started_event_rejected_without_changes PASSED [ 30%]
-tests/test_bookings.py::test_unauthenticated_booking_and_history_requests_return_401 PASSED [ 31%]
-tests/test_bookings.py::test_booking_ignores_client_supplied_user_id_and_preserves_booking_price_after_event_update PASSED [ 32%]
+ut_changes[bad_payload3] PASSED [ 26%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload4] PASSED [ 27%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload5] PASSED [ 27%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload6] PASSED [ 28%]
+
+tests/test_bookings.py::test_booking_invalid_ticket_quantities_rejected_without_changes[bad_payload7] PASSED [ 29%]
+
+tests/test_bookings.py::test_booking_nonexistent_event_returns_404 PASSED [ 29%]
+
+tests/test_bookings.py::test_booking_past_or_started_event_rejected_without_changes PASSED [ 30%]
+
+tests/test_bookings.py::test_unauthenticated_booking_and_history_requests_return_401 PASSED [ 31%]
+
+tests/test_bookings.py::test_booking_ignores_client_supplied_user_id_and_preserves_booking_price_after_event_update PASSED [ 32%]
+
 tests/test_bookings.py::test_failed_booking_insertion_rolls_back_seat_decrement 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -5562,7 +6125,7 @@ bb21be8 feat: initialize FastAPI app and persistent SQLite database configuratio
 08cec6d test: add failing tests for health endpoint and database setup
 4f3fbce chore: initialize project structure and backend dependencies
 commit 80aa158ab232b46ccc45d09d889911551d8967e2
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:43:09 2026 +0530
 
     feat: implement atomic ticket booking, booking history, and FK protections
@@ -5584,7 +6147,7 @@ Date:   Fri Dec 11 14:43:09 2026 +0530
  10 files changed, 410 insertions(+), 39 deletions(-)
 
 commit 3b6afb6deb2f155987e7084c7eaca9961ae6cffc
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:39:49 2026 +0530
 
     test: add failing tests for ticket booking, history, concurrency, and integrity
@@ -5823,14 +6386,22 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe tests/test_b
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-493.log
 Log output:
 <truncated 12 lines>
-cancellation.py::test_cancelling_booking_for_past_or_started_event_rejected FAILED [ 30%]
-tests/test_booking_cancellation.py::test_cancelling_booking_when_event_started_now_is_rejected FAILED [ 38%]
-tests/test_booking_cancellation.py::test_cancelling_nonexistent_booking_returns_404 PASSED [ 46%]
-tests/test_booking_cancellation.py::test_unauthenticated_and_invalid_token_cancellation_returns_401 FAILED [ 53%]
-tests/test_booking_cancellation.py::test_cancelled_booking_remains_in_history_and_seats_can_be_rebooked FAILED [ 61%]
-tests/test_booking_cancellation.py::test_event_with_cancelled_booking_history_remains_protected_from_deletion FAILED [ 69%]
-tests/test_booking_cancellation.py::test_failure_during_seat_restoration_rolls_back_booking_status FAILED [ 76%]
-tests/test_booking_cancellation.py::test_concurrent_cancellations_for_same_booking_restore_seats_only_once FAILED [ 84%]
+cancellation.py::test_cancelling_booking_for_past_or_started_event_rejected FAILED [ 30%]
+
+tests/test_booking_cancellation.py::test_cancelling_booking_when_event_started_now_is_rejected FAILED [ 38%]
+
+tests/test_booking_cancellation.py::test_cancelling_nonexistent_booking_returns_404 PASSED [ 46%]
+
+tests/test_booking_cancellation.py::test_unauthenticated_and_invalid_token_cancellation_returns_401 FAILED [ 53%]
+
+tests/test_booking_cancellation.py::test_cancelled_booking_remains_in_history_and_seats_can_be_rebooked FAILED [ 61%]
+
+tests/test_booking_cancellation.py::test_event_with_cancelled_booking_history_remains_protected_from_deletion FAILED [ 69%]
+
+tests/test_booking_cancellation.py::test_failure_during_seat_restoration_rolls_back_booking_status FAILED [ 76%]
+
+tests/test_booking_cancellation.py::test_concurrent_cancellations_for_same_booking_restore_seats_only_once FAILED [ 84%]
+
 tests/test_booking_cancellation.py::test_concurrent_bookings_and_cancellations_preserve_seat_consistency 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -5941,17 +6512,28 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-511.log
 Log output:
 <truncated 14 lines>
-n.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
-tests/test_auth.py::test_register_user_success PASSED                    [  4%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  7%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [  8%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [  8%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [  9%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 10%]
+n.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [  4%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  7%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [  8%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [  8%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [  9%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] PASSED [ 10%]
+
 tests/test_auth.py::test_register_weak_or_empty_password_rejected[12345678] 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -6015,64 +6597,122 @@ Duration: 12s
 Command exited with code 1.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 13 items / 12 deselected / 1 selected
-
-tests/test_booking_cancellation.py::test_failure_during_seat_restoration_rolls_back_booking_status FAILED [100%]
-
-================================== FAILURES ===================================
-_______ test_failure_during_seat_restoration_rolls_back_booking_status ________
-
-client = <starlette.testclient.TestClient object at 0x00000218D0730440>
-db_session = <sqlalchemy.orm.session.Session object at 0x00000218D0732900>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000218D0715350>
-test_session_factory = sessionmaker(class_='Session', autocommit=False, bind=Engine(sqlite:///C%3A/Users/mathu/AppData/Local/Temp/pytest-of-mathu/pytest-21/test_failure_during_seat_resto0/test_event_booking.db), autoflush=False, expire_on_commit=True)
-
-    def test_failure_during_seat_restoration_rolls_back_booking_status(
-        client: TestClient,
-        db_session: Session,
-        monkeypatch: pytest.MonkeyPatch,
-        test_session_factory: sessionmaker[Session],
-    ) -> None:
-        """A failure during seat restoration must roll back the booking status to confirmed."""
-        _, token = _create_user_and_token(db_session, "rollback.cancel@example.com")
-        event = _create_event(db_session, event_code="ROLLBACK-CANCEL", available_seats=10)
-        booking = _book_tickets(client, token, event.id, tickets=4)
-        booking_id = booking["id"]
-    
-        original_execute = Session.execute
-    
-        def fail_on_event_seat_restore(self: Session, statement: object, *args: object, **kwargs: object) -> object:
-            sql_text = str(statement).lower()
-            if sql_text.startswith("update events") and "available_seats =" in sql_text:
-                raise RuntimeError("Simulated seat restoration failure")
-            return original_execute(self, statement, *args, **kwargs)
-    
-        monkeypatch.setattr(Session, "execute", fail_on_event_seat_restore)
-    
-        with TestClient(app, raise_server_exceptions=False) as no_raise_client:
-            resp = no_raise_client.post(
-                f"/api/bookings/{booking_id}/cancel",
-                headers=_auth_header(token),
-            )
->           assert resp.status_code == 500
-E           assert 200 == 500
-E            +  where 200 = <Response [200 OK]>.status_code
-
-tests\test_booking_cancellation.py:386: AssertionError
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=========================== short test summary info ===========================
-FAILED tests/test_booking_cancellation.py::test_failure_during_seat_restoration_rolls_back_booking_status
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 13 items / 12 deselected / 1 selected
+
+
+
+tests/test_booking_cancellation.py::test_failure_during_seat_restoration_rolls_back_booking_status FAILED [100%]
+
+
+
+================================== FAILURES ===================================
+
+_______ test_failure_during_seat_restoration_rolls_back_booking_status ________
+
+
+
+client = <starlette.testclient.TestClient object at 0x00000218D0730440>
+
+db_session = <sqlalchemy.orm.session.Session object at 0x00000218D0732900>
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000218D0715350>
+
+test_session_factory = sessionmaker(class_='Session', autocommit=False, bind=Engine(sqlite:///C%3A/Users/mathu/AppData/Local/Temp/pytest-of-mathu/pytest-21/test_failure_during_seat_resto0/test_event_booking.db), autoflush=False, expire_on_commit=True)
+
+
+
+    def test_failure_during_seat_restoration_rolls_back_booking_status(
+
+        client: TestClient,
+
+        db_session: Session,
+
+        monkeypatch: pytest.MonkeyPatch,
+
+        test_session_factory: sessionmaker[Session],
+
+    ) -> None:
+
+        """A failure during seat restoration must roll back the booking status to confirmed."""
+
+        _, token = _create_user_and_token(db_session, "rollback.cancel@example.com")
+
+        event = _create_event(db_session, event_code="ROLLBACK-CANCEL", available_seats=10)
+
+        booking = _book_tickets(client, token, event.id, tickets=4)
+
+        booking_id = booking["id"]
+
+    
+
+        original_execute = Session.execute
+
+    
+
+        def fail_on_event_seat_restore(self: Session, statement: object, *args: object, **kwargs: object) -> object:
+
+            sql_text = str(statement).lower()
+
+            if sql_text.startswith("update events") and "available_seats =" in sql_text:
+
+                raise RuntimeError("Simulated seat restoration failure")
+
+            return original_execute(self, statement, *args, **kwargs)
+
+    
+
+        monkeypatch.setattr(Session, "execute", fail_on_event_seat_restore)
+
+    
+
+        with TestClient(app, raise_server_exceptions=False) as no_raise_client:
+
+            resp = no_raise_client.post(
+
+                f"/api/bookings/{booking_id}/cancel",
+
+                headers=_auth_header(token),
+
+            )
+
+>           assert resp.status_code == 500
+
+E           assert 200 == 500
+
+E            +  where 200 = <Response [200 OK]>.status_code
+
+
+
+tests\test_booking_cancellation.py:386: AssertionError
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+=========================== short test summary info ===========================
+
+FAILED tests/test_booking_cancellation.py::test_failure_during_seat_restoration_rolls_back_booking_status
+
 ================= 1 failed, 12 deselected, 1 warning in 0.75s =================
 
 ---
@@ -6109,17 +6749,28 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-523.log
 Log output:
 <truncated 11 lines>
-ion_rejects_duplicate_admin_email PASSED [  1%]
-tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  2%]
-tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
-tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
-tests/test_auth.py::test_register_user_success PASSED                    [  4%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  7%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [  8%]
+ion_rejects_duplicate_admin_email PASSED [  1%]
+
+tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [  4%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  7%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [  8%]
+
 tests/test_auth.py::test_register_weak_or_empty_password_rejected[] 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -6156,17 +6807,28 @@ Task Description: Push-Location backend; .\.venv\Scripts\pytest.exe -v --cov=app
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-530.log
 Log output:
 <truncated 13 lines>
-::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
-tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
-tests/test_auth.py::test_register_user_success PASSED                    [  4%]
-tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
-tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
-tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  7%]
-tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [  8%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [  8%]
-tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [  9%]
+::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [  4%]
+
+tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  7%]
+
+tests/test_auth.py::test_register_invalid_email_rejected[alice@invalid] PASSED [  8%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[] PASSED [  8%]
+
+tests/test_auth.py::test_register_weak_or_empty_password_rejected[        ] PASSED [  9%]
+
 tests/test_auth.py::test_register_weak_or_empty_password_rejected[short1] 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -6241,20 +6903,34 @@ Task Description: git status; Push-Location backend; .\.venv\Scripts\python.exe 
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-543.log
 Log output:
 <truncated 13 lines>
- -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-testpaths: tests
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 150 items
-
-tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  0%]
-tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  1%]
-tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  2%]
-tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
-tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
-tests/test_auth.py::test_register_user_success PASSED                    [  4%]
+ -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+testpaths: tests
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 150 items
+
+
+
+tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  0%]
+
+tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  1%]
+
+tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
+
+tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
+
+tests/test_auth.py::test_register_user_success PASSED                    [  4%]
+
 tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -6281,31 +6957,56 @@ Showing lines 1-35 of 216
 7:   (use "git push" to publish your local commits)
 8: 
 9: nothing to commit, working tree clean
-10: No broken requirements found.
-11: ['GET', 'HEAD'] /openapi.json
-12: ['GET', 'HEAD'] /docs
-13: ['GET', 'HEAD'] /docs/oauth2-redirect
-14: ['GET', 'HEAD'] /redoc
-15: ['GET'] /api/health
-16: ============================= test session starts =============================
-17: platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-18: cachedir: .pytest_cache
-19: rootdir: <WORKSPACE>\backend
-20: configfile: pytest.ini
-21: testpaths: tests
-22: plugins: anyio-4.16.0, cov-7.1.0
-23: collecting ... collected 150 items
-24: 
-25: tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  0%]
-26: tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  1%]
-27: tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  2%]
-28: tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
-29: tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
-30: tests/test_auth.py::test_register_user_success PASSED                    [  4%]
-31: tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
-32: tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
-33: tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
-34: tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
+10: No broken requirements found.
+
+11: ['GET', 'HEAD'] /openapi.json
+
+12: ['GET', 'HEAD'] /docs
+
+13: ['GET', 'HEAD'] /docs/oauth2-redirect
+
+14: ['GET', 'HEAD'] /redoc
+
+15: ['GET'] /api/health
+
+16: ============================= test session starts =============================
+
+17: platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+18: cachedir: .pytest_cache
+
+19: rootdir: <WORKSPACE>\backend
+
+20: configfile: pytest.ini
+
+21: testpaths: tests
+
+22: plugins: anyio-4.16.0, cov-7.1.0
+
+23: collecting ... collected 150 items
+
+24: 
+
+25: tests/test_admin_creation.py::test_admin_creation_service_creates_admin_with_hashed_password PASSED [  0%]
+
+26: tests/test_admin_creation.py::test_admin_creation_rejects_duplicate_admin_email PASSED [  1%]
+
+27: tests/test_admin_creation.py::test_admin_creation_does_not_promote_existing_normal_user PASSED [  2%]
+
+28: tests/test_admin_creation.py::test_admin_cli_script_creates_admin_using_getpass PASSED [  2%]
+
+29: tests/test_admin_creation.py::test_admin_cli_script_does_not_accept_password_flag PASSED [  3%]
+
+30: tests/test_auth.py::test_register_user_success PASSED                    [  4%]
+
+31: tests/test_auth.py::test_register_duplicate_email_rejected PASSED        [  4%]
+
+32: tests/test_auth.py::test_register_invalid_email_rejected[] PASSED        [  5%]
+
+33: tests/test_auth.py::test_register_invalid_email_rejected[plainaddress] PASSED [  6%]
+
+34: tests/test_auth.py::test_register_invalid_email_rejected[@missinglocal.com] PASSED [  6%]
+
 35: tests/test_auth.py::test_register_invalid_email_rejected[alice@] PASSED  [  7%]
 
 ---
@@ -6317,10 +7018,14 @@ Completed At: 2026-12-11T14:59:35+05:30
 Command exited with code 0.
 
 Command output:
-['GET', 'HEAD'] /openapi.json
-['GET', 'HEAD'] /docs
-['GET', 'HEAD'] /docs/oauth2-redirect
-['GET', 'HEAD'] /redoc
+['GET', 'HEAD'] /openapi.json
+
+['GET', 'HEAD'] /docs
+
+['GET', 'HEAD'] /docs/oauth2-redirect
+
+['GET', 'HEAD'] /redoc
+
 ['GET'] /api/health
 
 ---
@@ -6447,7 +7152,7 @@ bb21be8 feat: initialize FastAPI app and persistent SQLite database configuratio
 08cec6d test: add failing tests for health endpoint and database setup
 4f3fbce chore: initialize project structure and backend dependencies
 commit a8c2fcf4bcd7c1c954d6a6327705b6e2b2b2298c
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:57:22 2026 +0530
 
     feat: implement atomic booking cancellation and NullPool SQLite concurrency
@@ -6465,7 +7170,7 @@ Date:   Fri Dec 11 14:57:22 2026 +0530
  6 files changed, 239 insertions(+), 91 deletions(-)
 
 commit b0bca6b0c7c878144f0946afa5b45c7666595124
-Author: Mathujaa <mathujaapm@gmail.com>
+Author: Mathujaa <<REDACTED_EMAIL>>
 Date:   Fri Dec 11 14:50:15 2026 +0530
 
     test: add failing tests for booking cancellation and concurrency
@@ -6717,40 +7422,74 @@ Completed At: 2026-12-11T15:11:49+05:30
 Command exited with code 0.
 
 Command output:
-{
-  "/api/auth/register": [
-    "post"
-  ],
-  "/api/auth/login": [
-    "post"
-  ],
-  "/api/events": [
-    "get",
-    "post"
-  ],
-  "/api/events/search": [
-    "get"
-  ],
-  "/api/events/{event_id}": [
-    "put",
-    "delete"
-  ],
-  "/api/events/{event_id}/add-seats": [
-    "post"
-  ],
-  "/api/events/{event_id}/book": [
-    "post"
-  ],
-  "/api/bookings/me": [
-    "get"
-  ],
-  "/api/bookings/{booking_id}/cancel": [
-    "post"
-  ],
-  "/api/health": [
-    "get"
-  ]
-}
+{
+
+  "/api/auth/register": [
+
+    "post"
+
+  ],
+
+  "/api/auth/login": [
+
+    "post"
+
+  ],
+
+  "/api/events": [
+
+    "get",
+
+    "post"
+
+  ],
+
+  "/api/events/search": [
+
+    "get"
+
+  ],
+
+  "/api/events/{event_id}": [
+
+    "put",
+
+    "delete"
+
+  ],
+
+  "/api/events/{event_id}/add-seats": [
+
+    "post"
+
+  ],
+
+  "/api/events/{event_id}/book": [
+
+    "post"
+
+  ],
+
+  "/api/bookings/me": [
+
+    "get"
+
+  ],
+
+  "/api/bookings/{booking_id}/cancel": [
+
+    "post"
+
+  ],
+
+  "/api/health": [
+
+    "get"
+
+  ]
+
+}
+
 SCHEMAS: ['AddSeatsRequest', 'BookingCreateRequest', 'BookingEventSummary', 'BookingResponse', 'EventCreateRequest', 'EventResponse', 'EventUpdateRequest', 'HTTPValidationError', 'TokenResponse', 'UserLoginRequest', 'UserRegisterRequest', 'UserResponse', 'ValidationError']
 
 ---
@@ -8393,82 +9132,156 @@ Duration: 11s
 Command exited with code 1.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 4 items
-
-tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://localhost:5173] FAILED [ 25%]
-tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://127.0.0.1:5173] FAILED [ 50%]
-tests/test_cors.py::test_cors_preflight_allows_methods_and_authorization_header FAILED [ 75%]
-tests/test_cors.py::test_cors_rejects_unapproved_origin PASSED           [100%]
-
-================================== FAILURES ===================================
-_____ test_cors_allows_configured_frontend_origins[http://localhost:5173] _____
-
-client = <starlette.testclient.TestClient object at 0x000002973C8E67B0>
-origin = 'http://localhost:5173'
-
-    @pytest.mark.parametrize(
-        "origin",
-        [
-            "http://localhost:5173",
-            "http://127.0.0.1:5173",
-        ],
-    )
-    def test_cors_allows_configured_frontend_origins(
-        client: TestClient,
-        origin: str,
-    ) -> None:
-        """Allowed frontend origins should receive Access-Control-Allow-Origin."""
-        response = client.get("/api/health", headers={"Origin": origin})
-    
-        assert response.status_code == 200
->       assert response.headers.get("access-control-allow-origin") == origin
-E       AssertionError: assert None == 'http://localhost:5173'
-E        +  where None = get('access-control-allow-origin')
-E        +    where get = Headers({'content-length': '15', 'content-type': 'application/json'}).get
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 4 items
+
+
+
+tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://localhost:5173] FAILED [ 25%]
+
+tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://127.0.0.1:5173] FAILED [ 50%]
+
+tests/test_cors.py::test_cors_preflight_allows_methods_and_authorization_header FAILED [ 75%]
+
+tests/test_cors.py::test_cors_rejects_unapproved_origin PASSED           [100%]
+
+
+
+================================== FAILURES ===================================
+
+_____ test_cors_allows_configured_frontend_origins[http://localhost:5173] _____
+
+
+
+client = <starlette.testclient.TestClient object at 0x000002973C8E67B0>
+
+origin = 'http://localhost:5173'
+
+
+
+    @pytest.mark.parametrize(
+
+        "origin",
+
+        [
+
+            "http://localhost:5173",
+
+            "http://127.0.0.1:5173",
+
+        ],
+
+    )
+
+    def test_cors_allows_configured_frontend_origins(
+
+        client: TestClient,
+
+        origin: str,
+
+    ) -> None:
+
+        """Allowed frontend origins should receive Access-Control-Allow-Origin."""
+
+        response = client.get("/api/health", headers={"Origin": origin})
+
+    
+
+        assert response.status_code == 200
+
+>       assert response.headers.get("access-control-allow-origin") == origin
+
+E       AssertionError: assert None == 'http://localhost:5173'
+
+E        +  where None = get('access-control-allow-origin')
+
+E        +    where get = Headers({'content-length': '15', 'content-type': 'application/json'}).get
+
 E        +      where Headers({'content-length'
 <truncated 1027 bytes>
-ders({'content-length': '15', 'content-type': 'application/json'}).get
-E        +      where Headers({'content-length': '15', 'content-type': 'application/json'}) = <Response [200 OK]>.headers
-
-tests\test_cors.py:20: AssertionError
-_________ test_cors_preflight_allows_methods_and_authorization_header _________
-
-client = <starlette.testclient.TestClient object at 0x000002973C9B2FD0>
-
-    def test_cors_preflight_allows_methods_and_authorization_header(
-        client: TestClient,
-    ) -> None:
-        """Preflight OPTIONS requests from allowed origins must permit auth headers and methods."""
-        response = client.options(
-            "/api/events",
-            headers={
-                "Origin": "http://localhost:5173",
-                "Access-Control-Request-Method": "POST",
-                "Access-Control-Request-Headers": "Authorization, Content-Type",
-            },
-        )
-    
->       assert response.status_code == 200
-E       assert 405 == 200
-E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
-
-tests\test_cors.py:36: AssertionError
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=========================== short test summary info ===========================
-FAILED tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://localhost:5173]
-FAILED tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://127.0.0.1:5173]
-FAILED tests/test_cors.py::test_cors_preflight_allows_methods_and_authorization_header
+ders({'content-length': '15', 'content-type': 'application/json'}).get
+
+E        +      where Headers({'content-length': '15', 'content-type': 'application/json'}) = <Response [200 OK]>.headers
+
+
+
+tests\test_cors.py:20: AssertionError
+
+_________ test_cors_preflight_allows_methods_and_authorization_header _________
+
+
+
+client = <starlette.testclient.TestClient object at 0x000002973C9B2FD0>
+
+
+
+    def test_cors_preflight_allows_methods_and_authorization_header(
+
+        client: TestClient,
+
+    ) -> None:
+
+        """Preflight OPTIONS requests from allowed origins must permit auth headers and methods."""
+
+        response = client.options(
+
+            "/api/events",
+
+            headers={
+
+                "Origin": "http://localhost:5173",
+
+                "Access-Control-Request-Method": "POST",
+
+                "Access-Control-Request-Headers": "Authorization, Content-Type",
+
+            },
+
+        )
+
+    
+
+>       assert response.status_code == 200
+
+E       assert 405 == 200
+
+E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
+
+
+
+tests\test_cors.py:36: AssertionError
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+=========================== short test summary info ===========================
+
+FAILED tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://localhost:5173]
+
+FAILED tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://127.0.0.1:5173]
+
+FAILED tests/test_cors.py::test_cors_preflight_allows_methods_and_authorization_header
+
 =================== 3 failed, 1 passed, 1 warning in 1.95s ====================
 
 ---
@@ -8554,25 +9367,44 @@ Completed At: 2026-12-11T16:23:15+05:30
 Command exited with code 0.
 
 Command output:
-============================= test session starts =============================
-platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: <WORKSPACE>\backend
-configfile: pytest.ini
-plugins: anyio-4.16.0, cov-7.1.0
-collecting ... collected 4 items
-
-tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://localhost:5173] PASSED [ 25%]
-tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://127.0.0.1:5173] PASSED [ 50%]
-tests/test_cors.py::test_cors_preflight_allows_methods_and_authorization_header PASSED [ 75%]
-tests/test_cors.py::test_cors_rejects_unapproved_origin PASSED           [100%]
-
-============================== warnings summary ===============================
-.venv\Lib\site-packages\fastapi\testclient.py:1
-  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
-    from starlette.testclient import TestClient as TestClient  # noqa
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================= test session starts =============================
+
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- <WORKSPACE>\backend\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: <WORKSPACE>\backend
+
+configfile: pytest.ini
+
+plugins: anyio-4.16.0, cov-7.1.0
+
+collecting ... collected 4 items
+
+
+
+tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://localhost:5173] PASSED [ 25%]
+
+tests/test_cors.py::test_cors_allows_configured_frontend_origins[http://127.0.0.1:5173] PASSED [ 50%]
+
+tests/test_cors.py::test_cors_preflight_allows_methods_and_authorization_header PASSED [ 75%]
+
+tests/test_cors.py::test_cors_rejects_unapproved_origin PASSED           [100%]
+
+
+
+============================== warnings summary ===============================
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+
+  <WORKSPACE>\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
 ======================== 4 passed, 1 warning in 0.48s =========================
 
 ---
@@ -9026,7 +9858,7 @@ Phase 9 (Live Integration, Tooling Fixes, and Regression Verification) is comple
 - **No fabricated results:** Because Chrome remote debugging was unavailable, automated browser E2E execution and the 10 automated screenshots in `screenshots/` were not captured.
 - **Manual E2E Testing Instructions** (both servers are running outside the sandbox):
   1. Open `http://127.0.0.1:5173/login` in your browser.
-  2. **Admin flow:** Sign in with `e2e.admin@example.com` / `AdminE2EPass123` → verify redirect to `/admin` → create an event → test `Add Seats` → test `Edit` & `Delete` → sign out.
+  2. **Admin flow:** Sign in with `e2e.admin@example.com` / `<REDACTED_PASSWORD>` → verify redirect to `/admin` → create an event → test `Add Seats` → test `Edit` & `Delete` → sign out.
   3. **Normal user flow:** Go to `/register` → register a new user → sign in → verify redirect to `/events` → test `EventSearchBar` filters → click `Book Tickets` and confirm booking → verify `available_seats` decrements → open `/bookings` (`My Bookings`) → cancel booking and confirm → verify `cancelled` status & restored seats → verify `/admin` shows `Unauthorized Access`.
   4. **Responsiveness:** Test desktop (`1280px`), tablet (`768px`), and mobile (`375px`) viewports via browser DevTools.
 
@@ -9449,7 +10281,8 @@ Tool is running as a background task with task id: 096714da-ad86-4bd2-86f4-45e55
 Task Description: Push-Location backend; .\.venv\Scripts\python.exe -m pip check; if ($LASTEXITCODE -ne 0) { Pop-Location; exit 1 }; .\.venv\Scripts\pytest.exe -v --cov=app --cov-report=term-missing; $code = $LASTEXITCODE; Pop-Location; exit $code
 Task logs are available at: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-868.log
 Log output:
-No broken requirements found.
+No broken requirements found.
+
 
 YOU MUST TAKE ONE OF THE FOLLOWING TWO ACTIONS: A) either proceed to other relevant work (if any) or, B) simply update the user with a short message (that you have launched the command and will wait for it to finish) and end the turn.
  DO NOTHING ELSE.
@@ -9496,16 +10329,26 @@ Status: RUNNING
 Log: file:///<USER_HOME>/.gemini/antigravity/brain/096714da-ad86-4bd2-86f4-45e5545851d1/.system_generated/tasks/task-868.log
 Log output:
 <truncated 125 lines>
-counts_rejected[10.5] PASSED [ 74%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10.0] PASSED [ 75%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[True] PASSED [ 75%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[False] PASSED [ 76%]
-tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10] PASSED [ 77%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[not-a-date] PASSED [ 77%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[2026-13-45T10:00:00Z] PASSED [ 78%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[25/12/2026 18:00] PASSED [ 79%]
-tests/test_events.py::test_invalid_event_datetime_formats_rejected[] PASSED [ 79%]
-tests/test_events.py::test_authenticated_user_retrieves_upcoming_events_excluding_past_events PASSED [ 80%]
+counts_rejected[10.5] PASSED [ 74%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10.0] PASSED [ 75%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[True] PASSED [ 75%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[False] PASSED [ 76%]
+
+tests/test_events.py::test_negative_fractional_or_boolean_seat_counts_rejected[10] PASSED [ 77%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[not-a-date] PASSED [ 77%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[2026-13-45T10:00:00Z] PASSED [ 78%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[25/12/2026 18:00] PASSED [ 79%]
+
+tests/test_events.py::test_invalid_event_datetime_formats_rejected[] PASSED [ 79%]
+
+tests/test_events.py::test_authenticated_user_retrieves_upcoming_events_excluding_past_events PASSED [ 80%]
+
 tests/test_events.py::test_admin_updates_event_with_same_and_new_details 
 Last progress: 0s ago
 
@@ -9872,7 +10715,8 @@ On branch main
 Your branch is up to date with 'origin/main'.
 
 nothing to commit, working tree clean
-.gitkeep
+.gitkeep
+
 .gitkeep
 
 ---
@@ -10014,18 +10858,30 @@ Completed At: 2026-12-12T22:35:48+05:30
 Command exited with code 0.
 
 Command output:
-
-Name                Length
-----                ------
-.gitkeep                 0
-admindashboard.png   57128
-bookevent.png       111089
-createevent.png      99691
-event.png            78457
-login.png            55004
-mybookings.png       66236
-register.png         67709
-.gitkeep                 0
+
+
+Name                Length
+
+----                ------
+
+.gitkeep                 0
+
+admindashboard.png   57128
+
+bookevent.png       111089
+
+createevent.png      99691
+
+event.png            78457
+
+login.png            55004
+
+mybookings.png       66236
+
+register.png         67709
+
+.gitkeep                 0
+
 transcript.jsonl   1019989
 
 ---
@@ -10064,7 +10920,8 @@ Completed At: 2026-12-12T22:36:20+05:30
 Command exited with code 0.
 
 Command output:
-['step_index', 'source', 'type', 'status', 'created_at', 'content']
+['step_index', 'source', 'type', 'status', 'created_at', 'content']
+
 ['step_index', 'source', 'type', 'status', 'created_at', 'model', 'input_tokens', 'cache_read_tokens', 'output_tokens', 'thinking', 'tool_calls']
 
 ---

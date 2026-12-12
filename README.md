@@ -230,6 +230,16 @@ Copy-Item .env.example .env
 - **ChatGPT** was used for assessment planning, phased development prompts, architectural guidance, code review checklists, and manual testing guidance.
 - **Developer Oversight & Verification:** The developer manually tested the live website in the browser (15 verified checks), reviewed outputs, approved each development phase, and verified application behavior.
 - **Why Review & Verification Mattered:** All AI-generated code required careful review and verification. For example, during Phase 9 browser testing, the frontend rendered a blank page because `main.jsx` lacked `<BrowserRouter>`—existing Vitest component tests had missed this because they supplied their own `<MemoryRouter>` wrappers. Adding an entry-point regression test (`entrypoint.test.jsx`) and wrapping `main.jsx` in `<BrowserRouter>` resolved the issue.
-- **Productivity & Learning:** *[Developer Review Needed: Add your personal reflection on how AI assisted your productivity and learning during this assessment.]*
+### Personal Reflection
+
+Developing EventHub with AI assistance helped me understand the importance of structured development, Test-Driven Development, and continuous verification.
+
+I used AI tools to break down complex requirements into smaller tasks, understand implementation approaches, generate test cases, debug issues, and improve code quality.
+
+One important learning experience was identifying the missing BrowserRouter configuration even though the automated component tests passed. This demonstrated the importance of manual browser testing alongside automated testing.
+
+Through this project, I gained practical exposure to REST APIs, JWT authentication, role-based authorization, database transactions, concurrency handling, and responsive frontend development.
+
+AI improved my productivity and learning, but I also understood the importance of reviewing its outputs and verifying application behavior rather than blindly accepting generated solutions.
 - **Commit Attribution:** Every AI-assisted commit includes `Co-authored-by:` trailers for both `Google Antigravity` and `ChatGPT` with genuine Red-Green-Refactor commit history.
 - **Conversation Histories:** Complete AI conversation histories will be stored in `prompts/chatgpt-conversation.md` and `prompts/antigravity-conversation.md`.
